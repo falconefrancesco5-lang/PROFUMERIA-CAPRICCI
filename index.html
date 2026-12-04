@@ -3,7 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PROFUMERIA CAPRICCI | Sito Ufficiale — Moda, Fragranze &amp; Pelletteria Via Roma 22 Ramacca (CT)</title>
+    <title>Profumeria Capricci | Profumi, moda e borse a Ramacca (CT)</title>
+    <meta name="description" content="Profumeria Capricci a Ramacca (CT): profumi delle grandi marche, abbigliamento, borse, zaini e accessori. Via Roma 22. Informazioni e disponibilità su WhatsApp.">
+    <meta name="theme-color" content="#2D0A31">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="it_IT">
+    <meta property="og:site_name" content="Profumeria Capricci">
+    <meta property="og:title" content="Profumeria Capricci — Ramacca (CT)">
+    <meta property="og:description" content="Profumi, moda, borse e accessori in Via Roma 22 a Ramacca.">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232D0A31'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='40' text-anchor='middle' fill='%23E7D3A8'%3EC%3C/text%3E%3C/svg%3E">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"Store","name":"Profumeria Capricci","telephone":"+393208604264","email":"profumeriacapricci22@gmail.com",
+     "address":{"@type":"PostalAddress","streetAddress":"Via Roma, 22","postalCode":"95040","addressLocality":"Ramacca","addressRegion":"CT","addressCountry":"IT"},
+     "openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:30","closes":"13:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"16:30","closes":"20:00"}],
+     "sameAs":["https://www.instagram.com/profumeria.capricci.shop/"]}
+    </script>
 
 
     <!-- Google Fonts: Cormorant Garamond (Logotipo & Titoli Editoriali) + Plus Jakarta Sans (UI Luxury) -->
@@ -209,6 +223,12 @@
             transform-origin: left;
         }
 
+        .cx-secondary{display:block;width:100%;padding:14px;border:1px solid #2D0A31;background:#fff;color:#2D0A31;font-size:11px;letter-spacing:.2em;text-transform:uppercase;cursor:pointer;transition:background .3s,color .3s}
+        .cx-secondary:hover{background:#2D0A31;color:#fff}
+        :focus-visible{outline:2px solid #C8A96E;outline-offset:2px}
+        section[id]{scroll-margin-top:72px}
+        #cx-mondi,#top{scroll-margin-top:0}
+
         /* Rispetto preferenze accessibilità movimento ridotto */
         @media (prefers-reduced-motion: reduce) {
             .scroll-curtain,
@@ -288,9 +308,9 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                         Contattaci
                     </a>
 
-                    <button id="open-account-btn" aria-label="Area Clienti e Registrazione" class="p-2 hover:opacity-75 transition flex items-center gap-1.5">
+                    <button id="open-account-btn" aria-label="Il tuo profilo" class="p-2 hover:opacity-75 transition flex items-center gap-1.5">
                         <i data-lucide="user" class="w-[18px] h-[18px] stroke-[1.5]"></i>
-                        <span id="header-account-label" class="hidden md:inline text-[11px] uppercase tracking-[0.14em] font-normal">Accedi</span>
+                        <span id="header-account-label" class="hidden md:inline text-[11px] uppercase tracking-[0.14em] font-normal">Profilo</span>
                     </button>
 
                     <button id="open-wishlist-btn" aria-label="Wishlist" class="relative p-2 hover:opacity-75 transition flex items-center">
@@ -298,7 +318,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                         <span id="wishlist-count" class="ml-1 text-[10px] font-medium tracking-wider">0</span>
                     </button>
 
-                    <button id="open-bag-btn" aria-label="Shopping Bag" class="relative p-2 hover:opacity-75 transition flex items-center">
+                    <button id="open-bag-btn" aria-label="Lista richiesta" class="relative p-2 hover:opacity-75 transition flex items-center">
                         <i data-lucide="shopping-bag" class="w-[18px] h-[18px] stroke-[1.5]"></i>
                         <span id="bag-count" class="ml-1.5 w-4 h-4 rounded-full bg-lv-fuchsia text-white text-[9px] font-semibold flex items-center justify-center">0</span>
                     </button>
@@ -331,10 +351,10 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
         <!-- Immagine Editoriale Alta Moda animata allo scroll -->
         <div id="hero-parallax-media" class="absolute inset-0 w-full h-full will-change-transform" style="transform: scale(1.12) translate3d(0, 0, 0);">
             <img 
-                data-cx="1" src="" 
+                data-cx="1" src="anekke-01.webp" 
                 alt="Collezione Anekke da Profumeria Capricci" 
                
-                class="w-full h-full object-cover object-center" loading="lazy" decoding="async">
+                class="w-full h-full object-cover object-center" fetchpriority="high" decoding="async">
         </div>
 
         <!-- Velatura Viola Prugna & Gradiente Inferiore -->
@@ -361,7 +381,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
             </div>
 
             <h1 class="font-maison text-4xl sm:text-6xl lg:text-[74px] font-normal tracking-[0.06em] leading-[1.02] mb-4 drop-shadow-xs">
-                PROFUMERIA CAPRICCI.
+                PROFUMERIA CAPRICCI
             </h1>
 
             <div class="w-16 h-[1px] bg-gradient-to-r from-transparent via-[#C8A96E] to-transparent mb-3"></div>
@@ -385,9 +405,9 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
             </div>
 
             <!-- Indicatore Animato "Concediti un Capriccio" -->
-            <a href="#universi-scrollytelling" class="inline-flex flex-col items-center gap-2 text-[9px] uppercase tracking-[0.32em] text-white/80 hover:text-white transition">
+            <a href="#cx-mondi" class="inline-flex flex-col items-center gap-2 text-[9px] uppercase tracking-[0.32em] text-white/80 hover:text-white transition">
                 <span>Scorri</span>
-                <span class="w-[1px] h-8 bg-white/25 overflow-hidden relative block">codice
+                <span class="w-[1px] h-8 bg-white/25 overflow-hidden relative block">
                     <span class="block w-full h-full bg-fuchsia-300 animate-scroll-line"></span>
                 </span>
             </a>
@@ -446,7 +466,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
     <div>
       <div id="sc-stage" class="sc-stage">
         <div id="sc-cam" class="sc-cam">
-          <img src="altro-00.webp" alt="Campagna Extyn Italia — collezione in pelle" onerror="this.src='https://placehold.co/1088x1344/2D0A31/FFFFFF?text=Metti+extyn-campagna.jpg+accanto+al+file+HTML'" loading="lazy" decoding="async">
+          <img src="altro-00.webp" alt="Campagna Extyn Italia — collezione in pelle" loading="lazy" decoding="async">
         </div>
         <div id="sc-spot" class="sc-spot"></div>
         <div id="sc-pins"></div>
@@ -569,149 +589,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
   });
 })();
 </script>
-    <!-- ===================================================================== -->
-    <!-- 3. SCROLLYTELLING EDITORIALE "GLI UNIVERSI DELLA MAISON"              -->
-    <!-- ===================================================================== -->
-    <section id="universi-scrollytelling" class="relative py-24 sm:py-36 bg-white overflow-hidden">
-        
-        <!-- Tipografia Gigante Orizzontale legata allo Scroll -->
-        <div aria-hidden="true" class="pointer-events-none select-none overflow-hidden mb-16 sm:mb-24">
-            <div id="scroll-marquee-track" class="whitespace-nowrap font-maison text-[64px] sm:text-[120px] lg:text-[165px] leading-none tracking-[0.18em] uppercase text-lv-plum/[0.05] font-normal will-change-transform">
-                OLTRE 25 ANNI • OLTRE 25 ANNI • OLTRE 25 ANNI • OLTRE 25 ANNI •
-            </div>
-        </div>
-
-        <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
-            
-            <!-- Intestazione Sezione Editoriale Alta Grafica -->
-            <div class="scroll-reveal text-center max-w-3xl mx-auto mb-20 sm:mb-32">
-                <div class="inline-flex items-center gap-3 mb-4">
-                    <span class="w-8 h-[1px] bg-lv-champagne"></span>
-                    <span class="text-[10px] uppercase tracking-[0.34em] text-lv-royal font-medium">La Maison sul Territorio</span>
-                    <span class="w-8 h-[1px] bg-lv-champagne"></span>
-                </div>
-                <h2 class="font-maison text-3xl sm:text-5xl lg:text-6xl font-normal text-zinc-900 tracking-wide leading-[1.08] uppercase">
-                    Tutto Quello di Cui Hai Bisogno
-                </h2>
-            </div>
-
-            <!-- Racconto Asimmetrico Alternato con Rivelazioni Clip-Path, Cornici & Parallasse -->
-            <div class="space-y-28 sm:space-y-40">
-                
-                <!-- ATTO 01: ABBIGLIAMENTO -->
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-                    <div class="lg:col-span-7 relative">
-                        <div class="hidden sm:block absolute -top-4 -left-4 w-24 h-24 border-t border-l border-lv-champagne/70 pointer-events-none"></div>
-                        <div class="scroll-curtain editorial-frame lv-media-wrap aspect-[4/3] sm:aspect-[16/11] w-full cursor-pointer group" onclick="navigateToDepartment('Abbigliamento')">
-                            <img 
-                                data-cx="0" src="" 
-                                alt="Trench blu Anekke" 
-                               
-                                class="curtain-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                        </div>
-                    </div>
-                    <div class="lg:col-span-5 scroll-reveal parallax-text space-y-5 lg:pl-8 border-l border-lv-hairline" data-parallax-speed="0.06">
-                        <span class="font-maison italic text-3xl text-lv-champagne block">01.</span>
-                        <h3 class="font-maison text-3xl sm:text-5xl font-normal text-zinc-900 leading-[1.08] uppercase">
-                            Vesti Chi Sei Davvero
-                        </h3>
-                        <p class="text-xs sm:text-sm text-zinc-600 font-light leading-relaxed tracking-wide">
-                            Dai tagli sartoriali e femminili di Extyn, alle linee moderne e versatili di Axel, fino ai Total Look di Anekke. Una selezione curata per accompagnarti dal quotidiano alle occasioni speciali.
-                        </p>
-                        <div class="pt-2">
-                            <button onclick="navigateToDepartment('Abbigliamento')" class="lv-underline text-xs uppercase tracking-[0.22em] font-medium text-lv-plum hover:text-lv-fuchsia transition pb-1">
-                                Esplora Abbigliamento
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- ATTO 02: PROFUMERIA (Layout Invertito) -->
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-                    <div class="lg:col-span-5 order-2 lg:order-1 scroll-reveal parallax-text space-y-5 lg:pr-8 lg:text-right lg:border-l-0 lg:border-r border-lv-hairline" data-parallax-speed="0.06">
-                        <span class="font-maison italic text-3xl text-lv-champagne block">02.</span>
-                        <h3 class="font-maison text-3xl sm:text-5xl font-normal text-zinc-900 leading-[1.08] uppercase">
-                            Lascia il Segno Ovunque Vai
-                        </h3>
-                        <p class="text-xs sm:text-sm text-zinc-600 font-light leading-relaxed tracking-wide">
-                            Molto più di qualche grande nome. Accanto a classici e best-seller come Versace, Armani, Dolce &amp; Gabbana, Calvin Klein, Hugo Boss, Dior etc, in negozio trovi tantissime altre fragranze per lui, pensate per accompagnare ogni personalità e ogni momento della giornata.
-                        </p>
-                        <div class="pt-2">
-                            <button onclick="navigateToDepartment('Profumeria')" class="lv-underline text-xs uppercase tracking-[0.22em] font-medium text-lv-plum hover:text-lv-fuchsia transition pb-1">
-                                Esplora Profumeria
-                            </button>
-                        </div>
-                    </div>
-                    <div class="lg:col-span-7 order-1 lg:order-2 relative">
-                        <div class="hidden sm:block absolute -bottom-4 -right-4 w-24 h-24 border-b border-r border-lv-champagne/70 pointer-events-none"></div>
-                        <div class="scroll-curtain editorial-frame lv-media-wrap aspect-[4/3] sm:aspect-[16/11] w-full cursor-pointer group" onclick="navigateToDepartment('Profumeria')">
-                            <img 
-                                data-pf="301" src="" 
-                                alt="Profumeria Capricci: le grandi fragranze"
-                                class="curtain-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                        </div>
-                    </div>
-                </div>
-
-                <!-- ATTO 03: PELLETTERIA -->
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-                    <div class="lg:col-span-7 relative">
-                        <div class="hidden sm:block absolute -top-4 -left-4 w-24 h-24 border-t border-l border-lv-champagne/70 pointer-events-none"></div>
-                        <div class="scroll-curtain editorial-frame lv-media-wrap aspect-[4/3] sm:aspect-[16/11] w-full cursor-pointer group" onclick="navigateToDepartment('Pelletteria')">
-                            <img 
-                                data-cx="5" src="" 
-                                alt="Zaino Anekke patchwork" 
-                               
-                                class="curtain-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                        </div>
-                    </div>
-                    <div class="lg:col-span-5 scroll-reveal parallax-text space-y-5 lg:pl-8 border-l border-lv-hairline" data-parallax-speed="0.06">
-                        <span class="font-maison italic text-3xl text-lv-champagne block">03.</span>
-                        <h3 class="font-maison text-3xl sm:text-5xl font-normal text-zinc-900 leading-[1.08]">
-                            L'alleata perfetta dal mattino alla sera.
-                        </h3>
-                        <p class="text-xs sm:text-sm text-zinc-600 font-light leading-relaxed tracking-[0.2em] uppercase">
-                            Borse • Zaini • Tracolle • Portafogli • Pochette
-                        </p>
-                        <div class="pt-2">
-                            <button onclick="navigateToDepartment('Pelletteria')" class="lv-underline text-xs uppercase tracking-[0.22em] font-medium text-lv-plum hover:text-lv-fuchsia transition pb-1">
-                                Esplora Pelletteria
-                            </button>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- ATTO 04: ACCESSORI MODA (Layout Invertito) -->
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-14 items-center">
-                    <div class="lg:col-span-5 order-2 lg:order-1 scroll-reveal parallax-text space-y-5 lg:pr-8 lg:text-right lg:border-l-0 lg:border-r border-lv-hairline" data-parallax-speed="0.06">
-                        <span class="font-maison italic text-3xl text-lv-champagne block">04.</span>
-                        <h3 class="font-maison text-3xl sm:text-5xl font-normal text-zinc-900 leading-[1.08]">
-                            I Dettagli che Fanno la Differenza
-                        </h3>
-                        <p class="text-xs sm:text-sm text-zinc-600 font-light leading-relaxed tracking-[0.16em] uppercase">
-                            Piccoli dettagli che fanno la differenza.
-                        </p>
-                        <div class="pt-2">
-                            <button onclick="navigateToDepartment('Accessori Moda')" class="lv-underline text-xs uppercase tracking-[0.22em] font-medium text-lv-plum hover:text-lv-fuchsia transition pb-1">
-                                Esplora Accessori Moda
-                            </button>
-                        </div>
-                    </div>
-                    <div class="lg:col-span-7 order-1 lg:order-2 relative">
-                        <div class="hidden sm:block absolute -bottom-4 -right-4 w-24 h-24 border-b border-r border-lv-champagne/70 pointer-events-none"></div>
-                        <div class="scroll-curtain editorial-frame lv-media-wrap aspect-[4/3] sm:aspect-[16/11] w-full cursor-pointer group" onclick="navigateToDepartment('Accessori Moda')">
-                            <img 
-                                data-cx="11" src="" 
-                                alt="Portafoglio nero Anekke" 
-                               
-                                class="curtain-img w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" loading="lazy" decoding="async">
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
+    <div id="cx-anchor"></div>
 
     <!-- ===================================================================== -->
     <!-- 4B. LA SELEZIONE DEL GIORNO IN NEGOZIO — RAMACCA (CT)                 -->
@@ -731,7 +609,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
                 <div onclick="openProductQuickView(104)" class="scroll-reveal group cursor-pointer bg-white overflow-hidden border border-lv-hairline hover:border-lv-champagne hover:shadow-xl transition flex flex-col">
-                    <img data-cx="3" src="" alt="Zaino Time to Bloom con Manico" class="w-full aspect-[3/4] object-cover bg-white group-hover:scale-[1.03] transition duration-700" loading="lazy" decoding="async">
+                    <img data-cx="3" src="anekke-03.webp" alt="Zaino Time to Bloom con Manico" class="w-full aspect-[3/4] object-cover bg-white group-hover:scale-[1.03] transition duration-700" loading="lazy" decoding="async">
                     <div class="space-y-1.5 p-5 sm:p-6">
                         <span class="text-[9px] uppercase tracking-[0.2em] text-lv-royal font-semibold block">Anekke 2026-2027</span>
                         <h3 class="font-maison text-2xl text-zinc-900">Zaino Time to Bloom con Manico</h3>
@@ -740,7 +618,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                     </div>
                 </div>
                 <div onclick="openProductQuickView(119)" class="scroll-reveal group cursor-pointer bg-white overflow-hidden border border-lv-hairline hover:border-lv-champagne hover:shadow-xl transition flex flex-col">
-                    <img data-cx="18" src="" alt="Borsa Bordeaux con Fascia Floreale" class="w-full aspect-[3/4] object-cover bg-white group-hover:scale-[1.03] transition duration-700" loading="lazy" decoding="async">
+                    <img data-cx="18" src="anekke-18.webp" alt="Borsa Bordeaux con Fascia Floreale" class="w-full aspect-[3/4] object-cover bg-white group-hover:scale-[1.03] transition duration-700" loading="lazy" decoding="async">
                     <div class="space-y-1.5 p-5 sm:p-6">
                         <span class="text-[9px] uppercase tracking-[0.2em] text-lv-royal font-semibold block">Anekke 2026-2027</span>
                         <h3 class="font-maison text-2xl text-zinc-900">Borsa Bordeaux con Fascia Floreale</h3>
@@ -749,7 +627,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                     </div>
                 </div>
                 <div onclick="openProductQuickView(115)" class="scroll-reveal group cursor-pointer bg-white overflow-hidden border border-lv-hairline hover:border-lv-champagne hover:shadow-xl transition flex flex-col">
-                    <img data-cx="14" src="" alt="Trench Terracotta con Cintura" class="w-full aspect-[3/4] object-cover bg-white group-hover:scale-[1.03] transition duration-700" loading="lazy" decoding="async">
+                    <img data-cx="14" src="anekke-14.webp" alt="Trench Terracotta con Cintura" class="w-full aspect-[3/4] object-cover bg-white group-hover:scale-[1.03] transition duration-700" loading="lazy" decoding="async">
                     <div class="space-y-1.5 p-5 sm:p-6">
                         <span class="text-[9px] uppercase tracking-[0.2em] text-lv-royal font-semibold block">Anekke 2026-2027</span>
                         <h3 class="font-maison text-2xl text-zinc-900">Trench Terracotta con Cintura</h3>
@@ -919,9 +797,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                     </span>
                     <select id="sort-select" aria-label="Ordina creazioni" class="text-xs uppercase tracking-[0.14em] text-zinc-700 bg-transparent border-b border-zinc-300 focus:border-lv-plum py-1.5 pr-4 focus:outline-none cursor-pointer">
                         <option value="default">Ordina: Selezione Maison</option>
-                        <option value="promo">In Evidenza: Promo &amp; 2x1</option>
-                        <option value="price-asc">Prezzo: Crescente</option>
-                        <option value="price-desc">Prezzo: Decrescente</option>
+                        <option value="name">Nome: A – Z</option>
                     </select>
                 </div>
             </div>
@@ -960,10 +836,11 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
 
             <!-- Stato Nessun Risultato -->
             <div id="empty-catalog" class="hidden py-20 text-center space-y-4">
-                <p class="font-maison text-3xl text-zinc-800">Nessuna creazione trovata</p>
-                <p class="text-xs text-zinc-500 font-light max-w-md mx-auto">
+                <p id="empty-title" class="font-maison text-3xl text-zinc-800">Nessuna creazione trovata</p>
+                <p id="empty-text" class="text-xs text-zinc-500 font-light max-w-md mx-auto">
                     Prova a modificare i filtri selezionati oppure esplora tutte le collezioni disponibili in negozio.
                 </p>
+                <a id="empty-wa" style="margin:0 8px 12px" class="hidden btn-lv-primary inline-block px-7 py-3 text-xs uppercase tracking-[0.18em] font-medium" target="_blank" rel="noopener" href="https://wa.me/393208604264?text=Buongiorno%2C%20quali%20offerte%20sono%20disponibili%20oggi%3F">Chiedi le offerte su WhatsApp</a>
                 <button type="button" onclick="resetToHome()" class="btn-lv-primary px-7 py-3 text-xs uppercase tracking-[0.18em] font-medium">
                     Mostra Tutte le Creazioni
                 </button>
@@ -1007,7 +884,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                     <!-- Lascia una recensione -->
                     <div id="recensioni" class="p-5 bg-white border border-lv-hairline border-l-2 border-l-lv-champagne space-y-3">
                         <span class="text-[10px] uppercase tracking-[0.2em] text-lv-fuchsia font-semibold block">Lascia una Recensione</span>
-                        <p class="text-xs text-zinc-600 font-light leading-relaxed">Sei già stata da noi? Raccontaci la tua esperienza: ci aiuta a migliorare.</p>
+                        <p class="text-xs text-zinc-600 font-light leading-relaxed">Sei già passato a trovarci? Raccontaci la tua esperienza: ci aiuta a migliorare.</p>
                         <form id="review-form" class="space-y-3">
                             <input type="text" id="rev-name" required placeholder="Il tuo nome *" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
                             <div class="flex items-center gap-1" id="rev-stars" role="radiogroup" aria-label="Voto da 1 a 5">
@@ -1065,14 +942,14 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                 <!-- Immagine Architettonica Negozio + Form Contatto Rapido -->
                 <div class="lg:col-span-7 space-y-8">
                     <div class="scroll-curtain editorial-frame aspect-[4/5] w-full max-w-[600px] mx-auto overflow-hidden bg-lv-plum">
-                        <img data-pf="303" src="" alt="Total Look Anekke da Profumeria Capricci, Via Roma 22 Ramacca CT" class="curtain-img w-full h-full object-cover" loading="lazy" decoding="async">
+                        <img data-pf="303" src="profumo-303.webp" alt="Total Look Anekke da Profumeria Capricci, Via Roma 22 Ramacca CT" class="curtain-img w-full h-full object-cover" loading="lazy" decoding="async">
                     </div>
 
                     <!-- Modulo Contatto & Prenotazione Negozio -->
                     <form id="negozio-contact-form" class="scroll-reveal bg-white p-6 sm:p-8 border border-lv-hairline space-y-4">
                         <div class="flex items-center justify-between border-b border-lv-hairline pb-3">
                             <span class="text-[10px] uppercase tracking-[0.22em] text-lv-fuchsia font-semibold">Scrivici Direttamente</span>
-                            <span class="text-[11px] text-zinc-400 font-light">Risposta Immediata</span>
+                            <span class="text-[11px] text-zinc-400 font-light">Via WhatsApp</span>
                         </div>
                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                             <input type="text" id="contact-name" required placeholder="Nome e Cognome" class="w-full px-3.5 py-2.5 text-xs border border-zinc-200 focus:border-lv-plum focus:outline-none">
@@ -1179,7 +1056,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                 </div>
 
                 <span class="text-[11px] text-zinc-400 font-light">
-                    © 2026 Profumeria Capricci
+                    © <span id="year">2026</span> Profumeria Capricci
                 </span>
             </div>
         </div>
@@ -1229,7 +1106,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
 
                     <div class="pt-4 border-t border-lv-hairline space-y-2">
                         <button onclick="closeMenuDrawer(); openAccountDrawer();" class="w-full flex items-center justify-between text-left py-2 group">
-                            <span class="font-maison text-2xl text-lv-fuchsia group-hover:translate-x-1.5 transition-transform">Area Clienti &amp; Registrazione</span>
+                            <span class="font-maison text-2xl text-lv-fuchsia group-hover:translate-x-1.5 transition-transform">Il Tuo Profilo</span>
                             <i data-lucide="user" class="w-4 h-4 text-lv-fuchsia"></i>
                         </button>
 
@@ -1243,7 +1120,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                 <!-- Anteprima Editoriale Dinamica al passaggio del mouse -->
                 <div class="hidden md:block md:col-span-5 bg-lv-stone p-4 border border-lv-hairline">
                     <div class="aspect-[3/4] w-full overflow-hidden mb-3 bg-lv-plum">
-                        <img id="menu-preview-img" data-cx="14" src="" alt="Anteprima Reparto" class="w-full h-full object-cover transition-all duration-500" loading="lazy" decoding="async">
+                        <img id="menu-preview-img" data-cx="14" src="anekke-14.webp" alt="Anteprima Reparto" class="w-full h-full object-cover transition-all duration-500" loading="lazy" decoding="async">
                     </div>
                     <p id="menu-preview-caption" class="text-[10px] uppercase tracking-[0.18em] text-lv-plum font-medium">
                         Selezione Promo &amp; 2x1
@@ -1267,7 +1144,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
     <div id="account-backdrop" class="fixed inset-0 z-50 hidden bg-black/45 backdrop-blur-xs"></div>
     <aside id="account-drawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-white shadow-2xl transform translate-x-full lv-drawer flex flex-col">
         <div class="px-6 py-5 border-b border-lv-hairline flex items-center justify-between">
-            <span class="text-xs uppercase tracking-[0.2em] font-medium text-zinc-900">Area Clienti Capricci</span>
+            <span class="text-xs uppercase tracking-[0.2em] font-medium text-zinc-900">Il Tuo Profilo Capricci</span>
             <button id="close-account-btn" aria-label="Chiudi area clienti" class="p-1.5 text-zinc-500 hover:text-lv-plum transition">
                 <i data-lucide="x" class="w-5 h-5 stroke-[1.5]"></i>
             </button>
@@ -1316,20 +1193,10 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
     <div id="bag-backdrop" class="fixed inset-0 z-50 hidden bg-black/45 backdrop-blur-xs"></div>
     <aside id="bag-drawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-white shadow-2xl transform translate-x-full lv-drawer flex flex-col">
         <div class="px-6 py-5 border-b border-lv-hairline flex items-center justify-between">
-            <span class="text-xs uppercase tracking-[0.2em] font-medium text-zinc-900">Shopping Bag</span>
-            <button id="close-bag-btn" aria-label="Chiudi shopping bag" class="p-1.5 text-zinc-500 hover:text-lv-plum transition">
+            <span class="text-xs uppercase tracking-[0.2em] font-medium text-zinc-900">La Tua Lista Richiesta</span>
+            <button id="close-bag-btn" aria-label="Chiudi lista richiesta" class="p-1.5 text-zinc-500 hover:text-lv-plum transition">
                 <i data-lucide="x" class="w-5 h-5 stroke-[1.5]"></i>
             </button>
-        </div>
-
-        <!-- Barra Spedizione Gratuita -->
-        <div class="bg-lv-stone px-6 py-3 border-b border-lv-hairline">
-            <p id="shipping-progress-text" class="text-[11px] text-zinc-700 font-light tracking-wide text-center mb-1.5">
-                Spedizione gratuita a partire da € 59,00
-            </p>
-            <div class="w-full h-[2px] bg-zinc-200 overflow-hidden">
-                <div id="shipping-progress-bar" class="h-full bg-lv-fuchsia transition-all duration-500" style="width: 0%"></div>
-            </div>
         </div>
 
         <!-- Elenco Articoli -->
@@ -1352,7 +1219,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                     <div class="grid grid-cols-2 gap-2">
                         <button type="button" data-delivery="home" class="delivery-choice active p-2.5 border border-lv-plum bg-white text-left transition">
                             <span class="block text-[11px] font-medium text-lv-plum">Corriere Italia</span>
-                            <span class="block text-[10px] text-zinc-500 font-light">€ 4,90 (Gratis &gt; €59)</span>
+                            <span class="block text-[10px] text-zinc-500 font-light">€ 4,90 (gratis oltre € 59)</span>
                         </button>
                         <button type="button" data-delivery="catania" class="delivery-choice p-2.5 border border-zinc-300 bg-transparent text-left hover:border-lv-plum transition">
                             <span class="block text-[11px] font-medium text-zinc-800">Ramacca &amp; CT</span>
@@ -1371,7 +1238,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
             </label>
 
             <div>
-                <label for="payment-select" class="block text-[10px] uppercase tracking-[0.18em] text-zinc-500 mb-1.5">Metodo di Pagamento</label>
+                <label for="payment-select" class="block text-[10px] uppercase tracking-[0.18em] text-zinc-500 mb-1.5">Pagamento preferito</label>
                 <select id="payment-select" class="w-full px-3 py-2.5 bg-white border border-zinc-300 text-xs text-zinc-800 focus:outline-none focus:border-lv-plum">
                     <option value="Klarna — 3 rate senza interessi">Klarna — 3 rate senza interessi</option>
                     <option value="Scalapay — 3 rate senza interessi">Scalapay — 3 rate senza interessi</option>
@@ -1380,26 +1247,10 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                 </select>
             </div>
 
-            <div class="space-y-1.5 pt-2 border-t border-zinc-200 text-xs">
-                <div class="flex justify-between text-zinc-500 font-light">
-                    <span>Subtotale</span>
-                    <span id="bag-subtotal">€ 0,00</span>
-                </div>
-                <div class="flex justify-between text-zinc-500 font-light">
-                    <span>Consegna</span>
-                    <span id="bag-shipping">€ 0,00</span>
-                </div>
-                <div class="flex justify-between text-sm font-medium text-zinc-900 pt-1">
-                    <span class="uppercase tracking-[0.14em]">Totale</span>
-                    <span id="bag-total" class="text-lv-plum">€ 0,00</span>
-                </div>
-                <p id="bag-installments" class="text-[11px] text-lv-fuchsia font-light text-right">
-                    3 rate da € 0,00 senza interessi
-                </p>
-            </div>
+            <p class="text-[11px] text-zinc-500 font-light leading-snug">Prezzi e disponibilità ti vengono confermati dal negozio su WhatsApp, prima di qualsiasi pagamento.</p>
 
             <button id="complete-order-btn" class="btn-lv-primary w-full py-3.5 text-xs uppercase tracking-[0.2em] font-medium disabled:opacity-40 disabled:cursor-not-allowed">
-                Procedi all'Ordine
+                Invia la Richiesta su WhatsApp
             </button>
         </div>
     </aside>
@@ -1582,7 +1433,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
             'Abbigliamento': { subfilters: ['Tutti','Trench','Giacche & Piumini','Total Look'] },
             'Profumeria': { subfilters: ['Tutti','Donna','Uomo','Unisex'] },
             'Pelletteria': { subfilters: ['Tutti','Zaini','Borse','Portafogli & Pochette'] },
-            'Accessori Moda': { subfilters: ['Tutti'] },
+            'Accessori Moda': { subfilters: ['Tutti','Cappelli','Sciarpe & Berretti','Portagioie'] },
             'Promo': { subfilters: ['Tutti'] }
         };
 
@@ -1740,12 +1591,9 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
         let bag = [];
         let wishlist = [];
         let currentUser = null;
-        let accountTabMode = 'register'; // 'register' | 'login'
         let deliveryMode = 'home';
         let activeOptionInDrawer = '';
 
-        const FREE_SHIPPING_MIN = 59.00;
-        const DELIVERY_COST = 4.90;
 
         document.querySelectorAll('img[data-cx]').forEach(i => { i.src = CX_IMG[+i.dataset.cx]; });
 
@@ -1770,7 +1618,8 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
         // 4-BIS. NEVICATA NATALIZIA DORATA / PERLA NELL'HERO
         function initFestiveSnow() {
             const container = document.getElementById('festive-snow-layer');
-            if (!container || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+            const month = new Date().getMonth();
+            if (!container || (month !== 11 && month !== 10) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
 
             const flakeCount = matchMedia('(max-width:1024px)').matches ? 8 : 26;
             const fragment = document.createDocumentFragment();
@@ -1891,19 +1740,19 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
             },
             'Abbigliamento': {
                 img: CX_IMG[0],
-                caption: 'Prêt-à-Porter & Capispalla Sartoriali'
+                caption: 'Trench, piumini e total look'
             },
             'Profumeria': {
                 img: PF_IMG[204],
-                caption: 'Estratti puri & Haute Parfumerie'
+                caption: 'Le grandi marche, per lei e per lui'
             },
             'Pelletteria': {
                 img: CX_IMG[5],
-                caption: 'Borse a Mano & Piccola Pelletteria'
+                caption: 'Borse, zaini e piccola pelletteria'
             },
             'Accessori Moda': {
                 img: CX_IMG[11],
-                caption: 'Carré in Seta, Occhiali & Bijoux'
+                caption: 'Cappelli, sciarpe e portagioie'
             }
         };
 
@@ -2048,12 +1897,16 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                     p.name.toLowerCase().includes(q) || 
                     (p.brand || '').toLowerCase().includes(q) || 
                     p.department.toLowerCase().includes(q) || 
-                    p.subCategory.toLowerCase().includes(q);
+                    p.subCategory.toLowerCase().includes(q) ||
+                    (p.description || '').toLowerCase().includes(q) ||
+                    (p.badge || '').toLowerCase().includes(q);
 
                 return deptOk && subOk && searchOk;
             });
 
-            if (currentSort === 'price-asc') {
+            if (currentSort === 'name') {
+                items.sort((a, b) => a.name.localeCompare(b.name, 'it'));
+            } else if (currentSort === 'price-asc') {
                 items.sort((a, b) => a.price - b.price);
             } else if (currentSort === 'price-desc') {
                 items.sort((a, b) => b.price - a.price);
@@ -2062,6 +1915,14 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
             }
 
             counter.textContent = `${items.length} ${items.length === 1 ? 'Creazione' : 'Creazioni'}`;
+
+            const promoEmpty = currentDept === 'Promo' && !currentSearch.trim();
+            counter.classList.toggle('hidden', promoEmpty && items.length === 0);
+            document.getElementById('empty-title').textContent = promoEmpty ? 'Le offerte ti aspettano in negozio' : 'Nessuna creazione trovata';
+            document.getElementById('empty-text').textContent = promoEmpty
+                ? 'Formula 2x1 sugli articoli contrassegnati e sconti fino al 70%: scrivici per sapere quali sono disponibili oggi.'
+                : 'Prova a modificare i filtri oppure esplora tutte le collezioni disponibili in negozio.';
+            document.getElementById('empty-wa').classList.toggle('hidden', !promoEmpty);
 
             if (items.length === 0) {
                 grid.innerHTML = '';
@@ -2164,6 +2025,8 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                         Chiedi prezzo e disponibilità su WhatsApp
                     </a>
 
+                    <button type="button" onclick="addProductToBag(${product.id})" class="cx-secondary">Aggiungi alla lista richiesta</button>
+
                     <div class="pt-4 border-t border-lv-hairline space-y-4 text-xs text-zinc-600 font-light leading-relaxed">
                         ${isPf ? pfDetailsHTML(product) : ''}
                         <p>${product.description}</p>
@@ -2185,38 +2048,10 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
             btn.style.borderColor = '#2D0A31';
         }
 
-        function chooseProductOption(opt, btn) {
-            activeOptionInDrawer = opt;
-            document.getElementById('selected-opt-display').textContent = opt;
-            document.querySelectorAll('.qv-opt-btn').forEach(b => {
-                b.className = 'qv-opt-btn px-4 py-2 text-xs tracking-wider border border-zinc-300 bg-white text-zinc-800 hover:border-lv-plum font-light transition';
-            });
-            btn.className = 'qv-opt-btn px-4 py-2 text-xs tracking-wider border border-lv-plum bg-lv-plum text-white font-medium transition';
-        }
-
         function closeProductDrawer() {
             document.getElementById('product-backdrop').classList.add('hidden');
             document.getElementById('product-drawer').classList.add('translate-x-full');
             document.body.style.overflow = '';
-        }
-
-        function verifyNegozioAvailability(productId) {
-            const product = catalogProducts.find(p => p.id === productId);
-            if (!product) return;
-
-            closeProductDrawer();
-            document.getElementById('maison-modal-title').textContent = 'Disponibile in Negozio';
-            document.getElementById('maison-modal-text').textContent = 
-                `La creazione selezionata è attualmente disponibile presso il nostro Negozio. Puoi ritirarla gratuitamente o prenotare una prova riservata.`;
-            document.getElementById('maison-modal-box').innerHTML = `
-                <p><strong>Creazione:</strong> ${product.name} (${activeOptionInDrawer})</p>
-                <p><strong>Negozio:</strong> Profumeria Capricci</p>
-                <p><strong>Stato:</strong> Disponibilità immediata in negozio</p>
-            `;
-
-            const modal = document.getElementById('maison-modal');
-            modal.classList.remove('hidden');
-            modal.classList.add('flex');
         }
 
         // 9. WISHLIST
@@ -2311,7 +2146,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
 
             persistState();
             updateBagUI();
-            showToast('Aggiunto alla Shopping Bag');
+            showToast('Aggiunto alla lista richiesta');
         }
 
         function changeBagQty(index, delta) {
@@ -2333,58 +2168,17 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
         function updateBagUI() {
             const countEl = document.getElementById('bag-count');
             const container = document.getElementById('bag-items');
-            const subtotalEl = document.getElementById('bag-subtotal');
-            const shippingEl = document.getElementById('bag-shipping');
-            const totalEl = document.getElementById('bag-total');
-            const instEl = document.getElementById('bag-installments');
-            const progressText = document.getElementById('shipping-progress-text');
-            const progressBar = document.getElementById('shipping-progress-bar');
             const checkoutBtn = document.getElementById('complete-order-btn');
-
-            const totalQty = bag.reduce((sum, item) => sum + item.qty, 0);
-            if (countEl) countEl.textContent = totalQty;
-
-            const subtotal = bag.reduce((sum, item) => sum + item.price * item.qty, 0);
-
-            if (progressBar && progressText) {
-                const pct = Math.min(100, (subtotal / FREE_SHIPPING_MIN) * 100);
-                progressBar.style.width = `${pct}%`;
-                if (subtotal >= FREE_SHIPPING_MIN) {
-                    progressText.innerHTML = `<strong class="font-medium text-lv-plum">Spedizione gratuita sbloccata</strong> per il tuo ordine`;
-                } else {
-                    const remaining = formatEuro(FREE_SHIPPING_MIN - subtotal);
-                    progressText.innerHTML = `Aggiungi <strong class="font-medium text-lv-plum">${remaining}</strong> per la spedizione gratuita`;
-                }
-            }
-
-            let shipping = 0;
-            if (subtotal > 0) {
-                if (deliveryMode === 'neg') {
-                    shipping = 0;
-                } else if (deliveryMode === 'catania') {
-                    shipping = subtotal >= FREE_SHIPPING_MIN ? 0 : 3.50;
-                } else {
-                    shipping = subtotal >= FREE_SHIPPING_MIN ? 0 : DELIVERY_COST;
-                }
-            }
-
-            const total = subtotal + shipping;
-
-            if (subtotalEl) subtotalEl.textContent = formatEuro(subtotal);
-            if (shippingEl) shippingEl.textContent = shipping === 0 ? 'Gratuita' : formatEuro(shipping);
-            if (totalEl) totalEl.textContent = formatEuro(total);
-            if (instEl) instEl.textContent = `3 rate da ${formatEuro(total / 3)} senza interessi`;
+            if (countEl) countEl.textContent = bag.reduce((sum, item) => sum + item.qty, 0);
             if (checkoutBtn) checkoutBtn.disabled = bag.length === 0;
-
             if (!container) return;
 
             if (bag.length === 0) {
                 container.innerHTML = `
                     <div class="py-16 text-center space-y-3">
-                        <p class="font-maison text-2xl text-zinc-800">La tua Shopping Bag è vuota</p>
-                        <p class="text-xs text-zinc-500 font-light">Esplora le collezioni di Profumeria Capricci per iniziare.</p>
-                    </div>
-                `;
+                        <p class="font-maison text-2xl text-zinc-800">La tua lista è vuota</p>
+                        <p class="text-xs text-zinc-500 font-light">Aggiungi i prodotti che ti interessano e chiedi tutto con un solo messaggio.</p>
+                    </div>`;
                 return;
             }
 
@@ -2392,23 +2186,17 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                 <div class="flex gap-4 pb-5 border-b border-lv-hairline">
                     <img src="${item.image}" alt="${item.name}" class="w-20 h-24 object-cover bg-lv-stone shrink-0" loading="lazy" decoding="async">
                     <div class="flex-1 flex flex-col justify-between">
-                        <div>
-                            <div class="flex items-start justify-between gap-2">
-                                <h4 class="text-xs font-medium text-zinc-900 leading-snug">${item.name}</h4>
-                                <button onclick="removeBagItem(${idx})" aria-label="Rimuovi articolo" class="text-zinc-400 hover:text-zinc-800 text-xs">✕</button>
-                            </div>
-                            <p class="text-[11px] text-zinc-400 font-light mt-0.5">${item.option}</p>
-                            <p class="text-xs text-lv-plum font-medium mt-1">${formatEuro(item.price * item.qty)}</p>
+                        <div class="flex items-start justify-between gap-2">
+                            <h4 class="text-xs font-medium text-zinc-900 leading-snug">${item.name}</h4>
+                            <button onclick="removeBagItem(${idx})" aria-label="Rimuovi articolo" class="text-zinc-400 hover:text-zinc-800 text-xs">✕</button>
                         </div>
-
                         <div class="flex items-center gap-3 pt-2">
-                            <button onclick="changeBagQty(${idx}, -1)" class="w-6 h-6 border border-zinc-300 text-xs flex items-center justify-center hover:border-lv-plum">−</button>
+                            <button onclick="changeBagQty(${idx}, -1)" aria-label="Diminuisci quantità" class="w-6 h-6 border border-zinc-300 text-xs flex items-center justify-center hover:border-lv-plum">−</button>
                             <span class="text-xs font-medium w-4 text-center">${item.qty}</span>
-                            <button onclick="changeBagQty(${idx}, 1)" class="w-6 h-6 border border-zinc-300 text-xs flex items-center justify-center hover:border-lv-plum">+</button>
+                            <button onclick="changeBagQty(${idx}, 1)" aria-label="Aumenta quantità" class="w-6 h-6 border border-zinc-300 text-xs flex items-center justify-center hover:border-lv-plum">+</button>
                         </div>
                     </div>
-                </div>
-            `).join('');
+                </div>`).join('');
         }
 
         function openBagDrawer() {
@@ -2426,38 +2214,31 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
 
         function submitLuxuryOrder() {
             if (bag.length === 0) return;
-
-            const paymentMethod = document.getElementById('payment-select').value;
-            const giftWrap = document.getElementById('gift-wrap-checkbox').checked;
-            const subtotal = bag.reduce((sum, item) => sum + item.price * item.qty, 0);
-            const shipping = (deliveryMode === 'neg' || subtotal >= FREE_SHIPPING_MIN)
-                ? 0
-                : (deliveryMode === 'catania' ? 3.50 : DELIVERY_COST);
-            const total = subtotal + shipping;
-
-            const deliveryLabel = deliveryMode === 'neg'
-                ? 'Ritiro Gratuito in Negozio'
-                : (deliveryMode === 'catania' ? 'Consegna in Giornata — Ramacca & Catania' : 'Corriere Espresso Italia');
-
-            const customerGreeting = currentUser ? `Grazie ${currentUser.firstName}, il` : 'Il';
-
-            const waLines = bag.map(i => '- ' + i.qty + ' x ' + i.name + (i.option ? ' (' + i.option + ')' : '')).join('\n');
-            window.open('https://wa.me/393208604264?text=' + encodeURIComponent('Buongiorno Profumeria Capricci, vorrei ordinare:\n' + waLines + '\nConsegna: ' + deliveryLabel + '\nPagamento: ' + paymentMethod + '\nTotale: ' + formatEuro(total)), '_blank', 'noopener');
+            const payment = document.getElementById('payment-select').value;
+            const gift = document.getElementById('gift-wrap-checkbox').checked ? 'Sì' : 'No';
+            const delivery = deliveryMode === 'neg' ? 'Ritiro in negozio'
+                : (deliveryMode === 'catania' ? 'Consegna Ramacca & Catania' : 'Corriere Italia');
+            const lines = bag.map(i => '- ' + i.qty + ' x ' + i.name).join('\n');
+            const name = currentUser ? '\nNome: ' + currentUser.firstName + ' ' + currentUser.lastName : '';
+            openWhatsApp('Buongiorno Profumeria Capricci, vorrei sapere prezzo e disponibilità di:\n' + lines +
+                '\nConsegna: ' + delivery + '\nPagamento preferito: ' + payment + '\nConfezione regalo: ' + gift + name);
             closeBagDrawer();
-            document.getElementById('maison-modal-title').textContent = 'Ordine pronto su WhatsApp';
-            document.getElementById('maison-modal-text').textContent =
-                `Si è aperto WhatsApp con il riepilogo del tuo ordine: premi Invia per completarlo. Il negozio ti confermerà disponibilità e pagamento.`;
-            document.getElementById('maison-modal-box').innerHTML = `
-                <p><strong>Consegna:</strong> ${deliveryLabel}</p>
-                <p><strong>Pagamento:</strong> ${paymentMethod}</p>
-                <p><strong>Confezione Regalo:</strong> ${giftWrap ? 'Sì (Gratuita)' : 'Standard'}</p>
-                <p><strong>Totale Ordine:</strong> ${formatEuro(total)}</p>
-            `;
+            showModal('Richiesta pronta', 'Si è aperto WhatsApp con la tua lista: premi Invia. Il negozio ti confermerà prezzi e disponibilità.',
+                [['Consegna', delivery], ['Pagamento preferito', payment], ['Confezione regalo', gift]]);
+        }
 
-            bag = [];
-            persistState();
-            updateBagUI();
+        function openWhatsApp(text) {
+            window.open('https://wa.me/393208604264?text=' + encodeURIComponent(text), '_blank', 'noopener');
+        }
 
+        function escapeHTML(v) {
+            return String(v == null ? '' : v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+        }
+
+        function showModal(title, text, rows) {
+            document.getElementById('maison-modal-title').textContent = title;
+            document.getElementById('maison-modal-text').textContent = text;
+            document.getElementById('maison-modal-box').innerHTML = rows.map(r => `<p><strong>${r[0]}:</strong> ${escapeHTML(r[1])}</p>`).join('');
             const modal = document.getElementById('maison-modal');
             modal.classList.remove('hidden');
             modal.classList.add('flex');
@@ -2495,195 +2276,82 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
             document.body.style.overflow = '';
         }
 
-        function switchAccountTab(mode) {
-            accountTabMode = mode;
-            updateAccountUI();
-        }
-
         function updateAccountUI() {
             const headerLabel = document.getElementById('header-account-label');
             const body = document.getElementById('account-drawer-body');
             if (!body) return;
 
             if (currentUser) {
+                const u = {};
+                ['firstName','lastName','email','phone','address'].forEach(k => { u[k] = escapeHTML(currentUser[k]); });
                 if (headerLabel) headerLabel.textContent = currentUser.firstName;
                 body.innerHTML = `
                     <div class="space-y-6">
                         <div class="bg-lv-stone p-5 border border-lv-hairline space-y-2">
-                            <span class="text-[10px] uppercase tracking-[0.24em] text-lv-fuchsia font-semibold block">Cliente Registrato</span>
-                            <h3 class="font-maison text-2xl text-zinc-900">${currentUser.firstName} ${currentUser.lastName}</h3>
-                            <p class="text-xs text-zinc-500 font-light">${currentUser.email}</p>
-                            ${currentUser.phone ? `<p class="text-xs text-zinc-500 font-light">Tel: ${currentUser.phone}</p>` : ''}
+                            <h3 class="font-maison text-2xl text-zinc-900">${u.firstName} ${u.lastName}</h3>
+                            <p class="text-xs text-zinc-500 font-light">${u.email}</p>
+                            <p class="text-xs text-zinc-500 font-light">${u.phone}</p>
+                            <p class="text-xs text-zinc-500 font-light">${u.address}</p>
                         </div>
-
-                        <div class="space-y-3 text-xs text-zinc-600 font-light border-y border-lv-hairline py-5">
-                            <p class="uppercase tracking-[0.16em] text-[10px] text-zinc-400 font-medium">I Tuoi Vantaggi Capricci</p>
-                            <div class="flex items-center gap-2.5">
-                                <span class="w-1.5 h-1.5 rounded-full bg-lv-fuchsia"></span>
-                                <span>Accesso prioritario alle Promo 2x1 e nuovi arrivi</span>
-                            </div>
-                            <div class="flex items-center gap-2.5">
-                                <span class="w-1.5 h-1.5 rounded-full bg-lv-fuchsia"></span>
-                                <span>Confezione Regalo Capricci sempre gratuita</span>
-                            </div>
-                            <div class="flex items-center gap-2.5">
-                                <span class="w-1.5 h-1.5 rounded-full bg-lv-fuchsia"></span>
-                                <span>Ritiro rapido riservato in negozio</span>
-                            </div>
-                        </div>
-
-                        ${currentUser.address ? `
-                            <div class="text-xs space-y-1">
-                                <span class="uppercase tracking-[0.16em] text-[10px] text-zinc-400 block">Indirizzo Predefinito</span>
-                                <p class="text-zinc-800 font-normal">${currentUser.address}</p>
-                            </div>
-                        ` : ''}
-
-                        <div class="pt-4 space-y-3">
-                            <button onclick="closeAccountDrawer(); openBagDrawer();" class="btn-lv-primary w-full py-3.5 text-xs uppercase tracking-[0.18em] font-medium">
-                                Vai alla Shopping Bag
-                            </button>
-                            <button onclick="logoutClient()" class="w-full py-3 text-xs uppercase tracking-[0.16em] text-zinc-500 hover:text-lv-plum border border-zinc-200 transition">
-                                Esci dall'Account
-                            </button>
-                        </div>
-                    </div>
-                `;
+                        <button onclick="closeAccountDrawer(); openBagDrawer();" class="btn-lv-primary w-full py-3.5 text-xs uppercase tracking-[0.18em] font-medium">Vai alla lista richiesta</button>
+                        <button onclick="logoutClient()" class="cx-secondary">Cancella i miei dati</button>
+                    </div>`;
                 return;
             }
 
-            if (headerLabel) headerLabel.textContent = 'Accedi';
-
+            if (headerLabel) headerLabel.textContent = 'Profilo';
             body.innerHTML = `
                 <div class="space-y-6">
                     <div>
-                        <span class="text-[10px] uppercase tracking-[0.26em] text-lv-fuchsia font-semibold block mb-1.5">
-                            Club Profumeria Capricci
-                        </span>
-                        <h3 class="font-maison text-3xl font-normal text-zinc-900">
-                            ${accountTabMode === 'register' ? 'Crea il Tuo Profilo' : 'Bentornata in negozio'}
-                        </h3>
-                        <p class="text-xs text-zinc-500 font-light mt-1.5 leading-relaxed">
-                            Registrati per salvare i tuoi dati di spedizione, gestire la wishlist e ricevere inviti esclusivi alle campagne 2x1.
-                        </p>
+                        <span class="text-[10px] uppercase tracking-[0.26em] text-lv-fuchsia font-semibold block mb-1.5">Club Profumeria Capricci</span>
+                        <h3 class="font-maison text-3xl font-normal text-zinc-900">Entra nel Club</h3>
+                        <p class="text-xs text-zinc-500 font-light mt-1.5 leading-relaxed">Invia i tuoi dati al negozio su WhatsApp. Una copia resta salvata solo su questo dispositivo.</p>
                     </div>
-
-                    <div class="grid grid-cols-2 border-b border-lv-hairline">
-                        <button type="button" onclick="switchAccountTab('register')" class="py-3 text-xs uppercase tracking-[0.16em] border-b-2 transition ${
-                            accountTabMode === 'register' ? 'border-lv-fuchsia text-lv-plum font-medium' : 'border-transparent text-zinc-400 font-light'
-                        }">
-                            Registrati
-                        </button>
-                        <button type="button" onclick="switchAccountTab('login')" class="py-3 text-xs uppercase tracking-[0.16em] border-b-2 transition ${
-                            accountTabMode === 'login' ? 'border-lv-fuchsia text-lv-plum font-medium' : 'border-transparent text-zinc-400 font-light'
-                        }">
-                            Accedi
-                        </button>
-                    </div>
-
-                    ${accountTabMode === 'register' ? `
-                        <form id="client-register-form" onsubmit="handleClientRegister(event)" class="space-y-4">
-                            <div class="grid grid-cols-2 gap-3">
-                                <div>
-                                    <label class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Nome *</label>
-                                    <input type="text" id="reg-firstname" required placeholder="Es. Giulia" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
-                                </div>
-                                <div>
-                                    <label class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Cognome *</label>
-                                    <input type="text" id="reg-lastname" required placeholder="Es. Russo" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
-                                </div>
-                            </div>
-
-                            <div>
-                                <label class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Email *</label>
-                                <input type="email" id="reg-email" required placeholder="nome@email.it" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
-                            </div>
-
-                            <div>
-                                <label class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Telefono / WhatsApp *</label>
-                                <input type="tel" id="reg-phone" required placeholder="+39 333 000 0000" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
-                            </div>
-
-                            <div>
-                                <label class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Città e Indirizzo di Consegna</label>
-                                <input type="text" id="reg-address" placeholder="Via, numero civico, città" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
-                            </div>
-
-                            <div>
-                                <label class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Password * (min. 6 caratteri)</label>
-                                <input type="password" id="reg-password" minlength="6" required placeholder="••••••••" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
-                            </div>
-
-                            <label class="flex items-start gap-2.5 pt-1 cursor-pointer">
-                                <input type="checkbox" required class="mt-0.5 accent-[#C026D3]">
-                                <span class="text-[11px] text-zinc-500 font-light leading-snug">
-                                    Accetto l'informativa sulla privacy di Profumeria Capricci per la gestione degli ordini e delle comunicazioni riservate.
-                                </span>
-                            </label>
-
-                            <button type="submit" class="btn-lv-primary w-full py-3.5 text-xs uppercase tracking-[0.2em] font-medium mt-2">
-                                Completa Registrazione
-                            </button>
-                        </form>
-                    ` : `
-                        <form id="client-login-form" onsubmit="handleClientLogin(event)" class="space-y-4">
-                            <div>
-                                <label class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Email *</label>
-                                <input type="email" id="login-email" required placeholder="nome@email.it" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
-                            </div>
-
-                            <div>
-                                <label class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Password *</label>
-                                <input type="password" id="login-password" required placeholder="••••••••" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
-                            </div>
-
-                            <button type="submit" class="btn-lv-primary w-full py-3.5 text-xs uppercase tracking-[0.2em] font-medium mt-2">
-                                Entra nel Tuo Account
-                            </button>
-                        </form>
-                    `}
-                </div>
-            `;
+                    <form onsubmit="handleClientRegister(event)" class="space-y-4">
+                        <div>
+                            <label for="reg-firstname" class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Nome *</label>
+                            <input type="text" id="reg-firstname" required placeholder="Es. Giulia" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
+                        </div>
+                        <div>
+                            <label for="reg-lastname" class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Cognome *</label>
+                            <input type="text" id="reg-lastname" required placeholder="Es. Russo" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
+                        </div>
+                        <div>
+                            <label for="reg-email" class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Email *</label>
+                            <input type="email" id="reg-email" required placeholder="nome@email.it" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
+                        </div>
+                        <div>
+                            <label for="reg-phone" class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Telefono / WhatsApp *</label>
+                            <input type="tel" id="reg-phone" required placeholder="+39 333 000 0000" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
+                        </div>
+                        <div>
+                            <label for="reg-address" class="block text-[10px] uppercase tracking-[0.16em] text-zinc-500 mb-1">Indirizzo di consegna</label>
+                            <input type="text" id="reg-address" placeholder="Via, numero civico, città" class="w-full px-3.5 py-2.5 text-xs border border-zinc-300 focus:border-lv-plum focus:outline-none">
+                        </div>
+                        <label class="flex items-start gap-2.5 pt-1 cursor-pointer">
+                            <input type="checkbox" required class="mt-0.5 accent-[#C026D3]">
+                            <span class="text-[11px] text-zinc-500 font-light leading-snug">Acconsento a inviare questi dati a Profumeria Capricci per essere ricontattato.</span>
+                        </label>
+                        <button type="submit" class="btn-lv-primary w-full py-3.5 text-xs uppercase tracking-[0.2em] font-medium">Invia su WhatsApp</button>
+                    </form>
+                </div>`;
         }
 
         function handleClientRegister(e) {
             e.preventDefault();
-            const firstName = document.getElementById('reg-firstname').value.trim();
-            const lastName = document.getElementById('reg-lastname').value.trim();
-            const email = document.getElementById('reg-email').value.trim();
-            const phone = document.getElementById('reg-phone').value.trim();
-            const address = document.getElementById('reg-address').value.trim();
-
-            currentUser = { firstName, lastName, email, phone, address };
+            const v = id => document.getElementById(id).value.trim();
+            currentUser = { firstName: v('reg-firstname'), lastName: v('reg-lastname'), email: v('reg-email'), phone: v('reg-phone'), address: v('reg-address') };
             persistState();
+            openWhatsApp('Buongiorno Profumeria Capricci, vorrei iscrivermi al Club.\nNome: ' + currentUser.firstName + ' ' + currentUser.lastName + '\nEmail: ' + currentUser.email + '\nTelefono: ' + currentUser.phone + (currentUser.address ? '\nIndirizzo: ' + currentUser.address : ''));
             updateAccountUI();
-            window.open('https://wa.me/393208604264?text=' + encodeURIComponent('Buongiorno Profumeria Capricci, mi sono registrata sul sito.\nNome: ' + firstName + ' ' + lastName + '\nEmail: ' + email + '\nTelefono: ' + phone + (address ? '\nIndirizzo: ' + address : '')), '_blank', 'noopener');
-            showToast(`Benvenuta ${firstName}! Premi Invia su WhatsApp per completare la registrazione`);
-        }
-
-        function handleClientLogin(e) {
-            e.preventDefault();
-            const email = document.getElementById('login-email').value.trim();
-            const nameFromEmail = email.split('@')[0].replace(/[._-]/g, ' ');
-            const formattedName = nameFromEmail.charAt(0).toUpperCase() + nameFromEmail.slice(1);
-
-            currentUser = {
-                firstName: formattedName,
-                lastName: '',
-                email,
-                phone: '',
-                address: ''
-            };
-            persistState();
-            updateAccountUI();
-            showToast(`Bentornata ${formattedName}`);
+            showToast('Premi Invia su WhatsApp per completare');
         }
 
         function logoutClient() {
             currentUser = null;
             persistState();
             updateAccountUI();
-            showToast('Disconnessione effettuata');
+            showToast('Dati cancellati da questo dispositivo');
         }
 
         // 12. PERSISTENZA & TOAST
@@ -2798,7 +2466,13 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                 });
             });
 
-            document.getElementById('complete-order-btn').addEventListener('click', submitLuxuryOrder);
+            document.getElementById('complete-order-btn').addEventListener('click', () => window.submitLuxuryOrder());
+
+            document.addEventListener('keydown', e => {
+                if (e.key !== 'Escape') return;
+                closeMenuDrawer(); closeAccountDrawer(); closeProductDrawer(); closeWishlistDrawer(); closeBagDrawer(); closeMaisonModal();
+            });
+            document.getElementById('year').textContent = new Date().getFullYear();
 
             const contactForm = document.getElementById('negozio-contact-form');
             if (contactForm) {
@@ -2808,20 +2482,10 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                     const clientPhone = document.getElementById('contact-phone').value.trim();
                     const clientMsg = document.getElementById('contact-msg').value.trim();
 
-                    document.getElementById('maison-modal-title').textContent = 'Quasi fatto!';
-                    document.getElementById('maison-modal-text').textContent =
-                        `Grazie ${clientName}! Si è aperto WhatsApp con il tuo messaggio: premi Invia per completare la richiesta. Il negozio ti risponderà a breve.`;
-                    document.getElementById('maison-modal-box').innerHTML = `
-                        <p><strong>Cliente:</strong> ${clientName}</p>
-                        <p><strong>Recapito:</strong> ${clientPhone}</p>
-                        <p><strong>Messaggio:</strong> ${clientMsg}</p>
-                    `;
-
-                    window.open('https://wa.me/393208604264?text=' + encodeURIComponent('Buongiorno Profumeria Capricci, sono ' + clientName + ' (tel. ' + clientPhone + '). ' + clientMsg), '_blank', 'noopener');
+                    openWhatsApp('Buongiorno Profumeria Capricci, sono ' + clientName + ' (tel. ' + clientPhone + '). ' + clientMsg);
                     contactForm.reset();
-                    const modal = document.getElementById('maison-modal');
-                    modal.classList.remove('hidden');
-                    modal.classList.add('flex');
+                    showModal('Quasi fatto!', `Grazie ${clientName}! Si è aperto WhatsApp con il tuo messaggio: premi Invia per completare la richiesta.`,
+                        [['Cliente', clientName], ['Recapito', clientPhone], ['Messaggio', clientMsg]]);
                 });
             }
         }
@@ -2839,26 +2503,6 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
 /* Titolo hero lettera per lettera */
 .wow-char{display:inline-block;opacity:0;transform:translateY(60%) rotate(4deg);filter:blur(6px);animation:wowChar 1s cubic-bezier(.22,1,.36,1) forwards;animation-delay:calc(var(--i)*38ms + var(--base,0ms))}
 @keyframes wowChar{to{opacity:1;transform:none;filter:blur(0)}}
-
-/* Aurora che segue il mouse nell'hero */
-.wow-aurora{position:absolute;inset:0;z-index:5;pointer-events:none;mix-blend-mode:screen;
- background:radial-gradient(520px circle at var(--mx,50%) var(--my,40%),rgba(217,70,239,.28),transparent 60%),
- radial-gradient(380px circle at calc(100% - var(--mx,50%)) calc(100% - var(--my,40%)),rgba(200,169,110,.22),transparent 60%)}
-
-/* Cursore personalizzato */
-.wow-cur,.wow-cur *{cursor:none!important}
-.wow-cur input,.wow-cur textarea{cursor:text!important}
-.wow-dot,.wow-ring{position:fixed;top:0;left:0;width:0;height:0;z-index:140;pointer-events:none}
-.wow-dot i{position:absolute;width:6px;height:6px;margin:-3px 0 0 -3px;border-radius:50%;background:#C026D3}
-.wow-ring .rc{position:absolute;left:0;top:0;width:36px;height:36px;transform:translate(-50%,-50%);border:1px solid #C8A96E;border-radius:50%;display:flex;align-items:center;justify-content:center;font:600 9px 'Plus Jakarta Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#2D0A31;transition:width .35s cubic-bezier(.22,1,.36,1),height .35s cubic-bezier(.22,1,.36,1),background .3s}
-.wow-ring.hov .rc{width:56px;height:56px;background:rgba(200,169,110,.18)}
-.wow-ring.big .rc{width:88px;height:88px;background:rgba(200,169,110,.95)}
-
-/* Card prodotto: tilt 3D + riflesso di luce */
-#products-grid .lv-media-wrap{transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s;will-change:transform}
-#products-grid .lv-media-wrap:hover{box-shadow:0 34px 50px -26px rgba(45,10,49,.5)}
-#products-grid .lv-media-wrap::after{content:'';position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--gx,50%) var(--gy,50%),rgba(255,255,255,.38),transparent 60%)}
-#products-grid .lv-media-wrap:hover::after{opacity:1}
 
 /* Nastro dei marchi */
 .wow-ticker{background:#2D0A31;border-block:1px solid rgba(200,169,110,.35);overflow:hidden;padding:22px 0}
@@ -2904,7 +2548,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
     try { seen = sessionStorage.getItem('wowIntro'); } catch (e) {}
     let base = 0;
     if (!seen) {
-      base = 2300;
+      base = 1500;
       const ld = mk('div'); ld.id = 'wow-loader';
       const box = mk('div'); box.style.textAlign = 'center';
       const brand = mk('div', 'font-maison');
@@ -2916,25 +2560,15 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
       ld.appendChild(box);
       document.body.appendChild(ld);
       document.body.style.overflow = 'hidden';
-      setTimeout(() => ld.classList.add('out'), 1700);
-      setTimeout(() => { ld.remove(); document.body.style.overflow = ''; }, 2900);
+      setTimeout(() => ld.classList.add('out'), 900);
+      setTimeout(() => { ld.remove(); document.body.style.overflow = ''; }, 2050);
       try { sessionStorage.setItem('wowIntro', '1'); } catch (e) {}
     }
     const h1 = $('#top h1');
     if (h1) splitChars(h1, Math.max(0, base - 300));
   }
 
-  /* 2. AURORA HERO */
   const hero = $('#top');
-  if (hero && FINE && !RM) {
-    const a = mk('div', 'wow-aurora');
-    hero.insertBefore(a, hero.children[2] || null);
-    hero.addEventListener('mousemove', e => {
-      const r = hero.getBoundingClientRect();
-      a.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
-      a.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
-    }, { passive: true });
-  }
 
   /* 3. NASTRO MARCHI SOTTO L'HERO */
   if (hero) {
@@ -2951,54 +2585,6 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
       addEventListener('scroll', () => { vel = Math.min(12, Math.abs(scrollY - last)); last = scrollY; }, { passive: true });
       (function tick() { vel *= 0.92; if (anim) anim.playbackRate = 1 + vel * 0.6; requestAnimationFrame(tick); })();
     }
-  }
-
-  /* 4. CURSORE + PULSANTI MAGNETICI */
-  if (FINE && !RM) {
-    document.documentElement.classList.add('wow-cur');
-    const dot = mk('div', 'wow-dot'); dot.innerHTML = '<i></i>';
-    const ring = mk('div', 'wow-ring'); ring.innerHTML = '<div class="rc"></div>';
-    document.body.append(dot, ring);
-    const label = ring.firstChild;
-    let x = -100, y = -100, rx = -100, ry = -100, mag = null;
-
-    document.addEventListener('mousemove', e => {
-      x = e.clientX; y = e.clientY;
-      dot.style.transform = `translate(${x}px,${y}px)`;
-      const t = e.target.closest ? e.target : e.target.parentElement;
-      const big = t.closest('.lv-card .lv-media-wrap,.scroll-curtain');
-      const hov = t.closest('a,button,[onclick],select,label');
-      ring.classList.toggle('big', !!big);
-      ring.classList.toggle('hov', !!hov && !big);
-      label.textContent = big ? 'Scopri' : '';
-
-      const m = t.closest('.btn-lv-primary,#top button,#top a[href^="#"]');
-      if (mag && mag !== m) { mag.style.transform = ''; mag = null; }
-      if (m) {
-        const r = m.getBoundingClientRect();
-        m.style.transform = `translate(${(x - r.left - r.width / 2) * 0.22}px,${(y - r.top - r.height / 2) * 0.35}px)`;
-        mag = m;
-      }
-    }, { passive: true });
-    document.addEventListener('mouseleave', () => { if (mag) { mag.style.transform = ''; mag = null; } });
-    (function loop() { rx += (x - rx) * 0.16; ry += (y - ry) * 0.16; ring.style.transform = `translate(${rx}px,${ry}px)`; requestAnimationFrame(loop); })();
-  }
-
-  /* 5. TILT 3D SULLE CARD PRODOTTO */
-  const grid = $('#products-grid');
-  if (grid && FINE && !RM) {
-    grid.addEventListener('mousemove', e => {
-      const w = e.target.closest('.lv-media-wrap'); if (!w) return;
-      const r = w.getBoundingClientRect();
-      const px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
-      w.style.transform = `perspective(900px) rotateY(${(px - .5) * 10}deg) rotateX(${(.5 - py) * 10}deg) scale(1.02)`;
-      w.style.setProperty('--gx', px * 100 + '%');
-      w.style.setProperty('--gy', py * 100 + '%');
-    });
-    grid.addEventListener('mouseout', e => {
-      const w = e.target.closest('.lv-media-wrap');
-      if (w && !w.contains(e.relatedTarget)) w.style.transform = '';
-    });
   }
 
   /* 6. L'ARTICOLO VOLA NELLA SHOPPING BAG */
@@ -3028,46 +2614,11 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
     };
   }
 
-  /* 7. CORIANDOLI ORO ALLA CONFERMA ORDINE */
-  function confetti() {
-    const c = mk('canvas');
-    c.style.cssText = 'position:fixed;inset:0;width:100%;height:100%;z-index:130;pointer-events:none';
-    c.width = innerWidth; c.height = innerHeight;
-    document.body.appendChild(c);
-    const g = c.getContext('2d');
-    const cols = ['#C8A96E', '#E7D3A8', '#D946EF', '#4A154B', '#FFFFFF'];
-    const P = Array.from({ length: 150 }, () => ({
-      x: innerWidth / 2, y: innerHeight * 0.6,
-      vx: (Math.random() - .5) * 16, vy: -Math.random() * 17 - 4,
-      w: 4 + Math.random() * 6, h: 6 + Math.random() * 8,
-      r: Math.random() * 6, vr: (Math.random() - .5) * .3,
-      c: cols[Math.random() * cols.length | 0]
-    }));
-    let f = 0;
-    (function d() {
-      g.clearRect(0, 0, c.width, c.height);
-      P.forEach(p => {
-        p.vy += .35; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
-        g.save(); g.translate(p.x, p.y); g.rotate(p.r); g.fillStyle = p.c;
-        g.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); g.restore();
-      });
-      if (++f < 170) requestAnimationFrame(d); else c.remove();
-    })();
-  }
-  const _order = window.submitLuxuryOrder;
-  if (typeof _order === 'function') {
-    window.submitLuxuryOrder = function () {
-      const hadItems = bag.length > 0;
-      const res = _order.apply(this, arguments);
-      if (hadItems && !RM) confetti();
-      return res;
-    };
-  }
 })();
 </script>
 <!-- CAPRICCI: TESTO CHE SI ACCENDE ALLO SCROLL — incolla sotto il blocco precedente, prima di </body> -->
 <style>
-.wow-words{position:relative;height:260vh;background:#fff}
+.wow-words{position:relative;height:180vh;background:#fff}
 .wow-words-in{position:sticky;top:0;height:100vh;height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:90px 24px 40px;text-align:center}
 .wow-words-eyebrow{font:600 10px 'Plus Jakarta Sans',sans-serif;letter-spacing:.32em;text-transform:uppercase;color:#C026D3;margin-bottom:28px;display:flex;align-items:center;gap:12px}
 .wow-words-eyebrow::before,.wow-words-eyebrow::after{content:'';width:32px;height:1px;background:#C8A96E}
@@ -3145,7 +2696,6 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
 @keyframes cxFill{to{transform:scaleX(1)}}
 
 /* Galleria orizzontale "I nostri mondi" */
-#universi-scrollytelling{display:none}
 #cx-mondi{position:relative;height:400vh;background:#1E0621}
 .cx-pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
 .cx-track{display:flex;height:100%;width:400%;will-change:transform}
@@ -3166,9 +2716,6 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
 /* Catalogo: le schede entrano in profondità */
 #products-grid .scroll-reveal{transform:perspective(900px) translateY(70px) rotateX(14deg) scale(.92)}
 #products-grid .scroll-reveal.is-visible{transform:none}
-
-/* Polvere d'oro */
-#cx-dust{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:45}
 
 /* Barra rapida su telefono */
 #cx-dock{display:none}
@@ -3212,15 +2759,6 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
     ['Accessori Moda', CX_IMG[13], 'Il dettaglio', 'Piccoli dettagli che fanno la differenza.']
   ];
 
-  /* 1. Correzione: parola "codice" finita per errore nell'hero */
-  const cue = $('#top a[href="#universi-scrollytelling"]');
-  if (cue) {
-    cue.setAttribute('href', '#cx-mondi');
-    cue.querySelectorAll('span').forEach(s => s.childNodes.forEach(n => {
-      if (n.nodeType === 3 && n.textContent.trim() === 'codice') n.remove();
-    }));
-  }
-
   /* 2. Conto alla rovescia di Natale */
   const badge = [...document.querySelectorAll('#hero-parallax-content span')].find(s => s.textContent.includes('Noël'));
   if (badge) {
@@ -3228,6 +2766,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
     const days = Math.round((new Date(now.getFullYear(), 11, 25) - new Date(now.getFullYear(), now.getMonth(), now.getDate())) / 864e5);
     if (days > 0 && days <= 60) badge.textContent = days === 1 ? 'Domani è Natale' : `Mancano ${days} giorni a Natale`;
     else if (days === 0) badge.textContent = 'Buon Natale';
+    else badge.textContent = 'Nuova Collezione';
   }
 
   /* 3. Hero che cambia scena */
@@ -3256,7 +2795,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
   }
 
   /* 4. Galleria orizzontale a tutto schermo */
-  const old = $('#universi-scrollytelling');
+  const old = $('#cx-anchor');
   if (old) {
     const sec = el('section', { id: 'cx-mondi', 'aria-label': 'I nostri reparti' },
       `<div class="cx-pin"><div class="cx-track">${MONDI.map(([dep, img, title, text], i) => `
@@ -3266,7 +2805,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
           <div class="cx-copy"><small>${dep}</small><h3>${title}</h3><p>${text}</p>
           <button type="button" class="cx-go" data-dep="${dep}">Esplora</button></div>
         </article>`).join('')}</div></div>`);
-    old.before(sec);
+    old.replaceWith(sec);
     sec.querySelectorAll('.cx-go').forEach(b => b.addEventListener('click', () => navigateToDepartment(b.dataset.dep)));
     const track = $('.cx-track', sec), panels = [...track.children];
     if (!RM) {
@@ -3287,41 +2826,11 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
     }
   }
 
-  /* 5. Scia di polvere d'oro, con mouse e con il dito */
-  if (!RM && matchMedia('(hover:hover) and (pointer:fine)').matches) {
-    const cv = el('canvas', { id: 'cx-dust', 'aria-hidden': 'true' });
-    document.body.appendChild(cv);
-    const g = cv.getContext('2d');
-    let parts = [], running = false;
-    const size = () => { cv.width = innerWidth; cv.height = innerHeight; };
-    size(); addEventListener('resize', size);
-    const draw = () => {
-      g.clearRect(0, 0, cv.width, cv.height);
-      parts = parts.filter(p => p.a > 0.02);
-      parts.forEach(p => {
-        p.x += p.vx; p.y += p.vy; p.vy -= 0.015; p.a *= 0.955;
-        g.globalAlpha = p.a; g.fillStyle = p.c;
-        g.beginPath(); g.arc(p.x, p.y, p.r, 0, 7); g.fill();
-      });
-      if (parts.length) requestAnimationFrame(draw); else running = false;
-    };
-    const spray = (x, y, n, force) => {
-      for (let i = 0; i < n && parts.length < 220; i++) parts.push({
-        x, y, vx: (Math.random() - .5) * force, vy: (Math.random() - .5) * force,
-        r: Math.random() * 2.2 + .6, a: .9, c: Math.random() > .35 ? '#C8A96E' : '#D946EF'
-      });
-      if (!running) { running = true; requestAnimationFrame(draw); }
-    };
-    addEventListener('pointermove', e => spray(e.clientX, e.clientY, 1, 1.2), { passive: true });
-    addEventListener('touchmove', e => spray(e.touches[0].clientX, e.touches[0].clientY, 2, 1.8), { passive: true });
-    addEventListener('pointerdown', e => spray(e.clientX, e.clientY, 22, 5), { passive: true });
-  }
-
   /* 6. Barra rapida su telefono */
   const dock = el('nav', { id: 'cx-dock', 'aria-label': 'Azioni rapide' },
     `<a href="https://wa.me/${WA}" target="_blank" rel="noopener">WhatsApp</a>
      <button type="button" data-a="cat">Collezione</button>
-     <button type="button" data-a="bag">Bag (<span>0</span>)</button>`);
+     <button type="button" data-a="bag">Lista (<span>0</span>)</button>`);
   document.body.appendChild(dock);
   $('[data-a="cat"]', dock).onclick = () => navigateToDepartment('Tutte le Creazioni');
   $('[data-a="bag"]', dock).onclick = () => openBagDrawer();
