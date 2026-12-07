@@ -796,7 +796,28 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
 .pf-chip{transition:all .3s}
 .pf-chip:hover{background:#C8A96E;color:#2D0A31;border-color:#C8A96E}
 </style>
-<section id="pf-showcase" class="relative py-20 sm:py-28 text-white overflow-hidden border-b border-lv-hairline">
+    <!-- ===== TROVA IL REGALO: quiz in 3 passi che finisce su WhatsApp ===== -->
+    <section id="regalo" class="gf-wrap" aria-labelledby="gf-title">
+        <div class="gf-inner">
+            <p class="gf-kicker">Idee regalo di Natale</p>
+            <h2 id="gf-title" class="font-maison gf-title">Non sai cosa regalare? Ti consigliamo noi.</h2>
+            <p class="gf-sub">Rispondi a tre domande. Poi ci scrivi su WhatsApp e ti rispondiamo con le proposte giuste, anche con foto.</p>
+
+            <div class="gf-card" id="gf-card">
+                <div class="gf-progress" aria-hidden="true"><span id="gf-bar"></span></div>
+                <p class="gf-step" id="gf-step" aria-live="polite"></p>
+                <h3 class="font-maison gf-q" id="gf-q"></h3>
+                <div class="gf-options" id="gf-options" role="group"></div>
+                <div class="gf-actions">
+                    <button type="button" class="gf-back" id="gf-back" hidden>Indietro</button>
+                    <a class="gf-send" id="gf-send" hidden target="_blank" rel="noopener noreferrer" data-wa-source="gift_finder">Scrivici su WhatsApp</a>
+                </div>
+                <p class="gf-note" id="gf-note" hidden>Si apre WhatsApp con il messaggio già scritto: tu premi solo Invia.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pf-showcase" class="relative py-20 sm:py-28 text-white overflow-hidden border-b border-lv-hairline">
     <div class="max-w-[1440px] mx-auto px-5 sm:px-8 lg:px-12">
         <div class="scroll-reveal flex flex-col lg:flex-row lg:items-end justify-between gap-8 mb-12 pb-8 border-b border-white/15">
             <div class="max-w-2xl">
@@ -2895,5 +2916,143 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
 })();
 </script>
 <!-- ===== FINE CAPRICCI IMMERSIVO ===== -->
+
+<!-- ===== CAPRICCI: BARRA WHATSAPP FISSA + QUIZ REGALO (leggero, compatibile con la modalità iPhone) ===== -->
+<style id="wa-boost">
+:root { --cp-plum:#2D0A31; --cp-gold:#C8A96E; --cp-wa:#1FA855; }
+
+/* Barra WhatsApp sempre visibile */
+#wa-bar { box-sizing:border-box; position:fixed; z-index:45; left:0; right:0; bottom:0; width:100%; display:flex; align-items:center; gap:12px;
+  padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px)); background:var(--cp-plum); color:#fff;
+  border-top:1px solid rgba(200,169,110,.55); }
+#wa-status { flex:1; min-width:0; font:400 12px/1.35 'Plus Jakarta Sans',sans-serif; }
+#wa-status b { display:flex; align-items:center; gap:7px; font-weight:600; font-size:13px; }
+#wa-status small { display:block; opacity:.75; font-size:11.5px; margin-top:1px; }
+#wa-dot { width:9px; height:9px; border-radius:50%; background:#9CA3AF; flex:none; }
+#wa-bar.is-open #wa-dot { background:#34D27B; }
+#wa-cta { flex:none; background:var(--cp-wa); color:#fff; text-decoration:none; font:600 13px/1 'Plus Jakarta Sans',sans-serif;
+  padding:13px 18px; border-radius:999px; white-space:nowrap; }
+#wa-cta:hover { filter:brightness(1.08); }
+#wa-cta:focus-visible, .gf-opt:focus-visible, .gf-send:focus-visible, .gf-back:focus-visible { outline:2px solid var(--cp-gold); outline-offset:3px; }
+body { padding-bottom:68px; }
+@media (min-width:768px) {
+  #wa-bar { left:auto; right:22px; bottom:22px; width:auto; border:1px solid rgba(200,169,110,.55); border-radius:999px; padding:9px 10px 9px 18px; box-shadow:0 10px 30px rgba(45,10,49,.28); max-width:420px; }
+  body { padding-bottom:0; }
+}
+
+/* Quiz regalo */
+.gf-wrap { background:#FBF8F3; padding:72px 20px; border-bottom:1px solid #EAE3D6; }
+.gf-inner { max-width:720px; margin:0 auto; text-align:center; }
+.gf-kicker { margin:0 0 10px; font:500 12px/1 'Plus Jakarta Sans',sans-serif; letter-spacing:.14em; text-transform:uppercase; color:#8A6A2F; }
+.gf-title { margin:0 0 12px; font-size:clamp(30px,5vw,46px); line-height:1.12; font-weight:500; color:var(--cp-plum); }
+.gf-sub { margin:0 auto 30px; max-width:520px; font:300 15px/1.7 'Plus Jakarta Sans',sans-serif; color:#52525B; }
+.gf-card { background:#fff; border:1px solid #E7DFD0; padding:26px 22px 22px; text-align:left; }
+.gf-progress { height:3px; background:#EFE8DA; margin-bottom:18px; }
+.gf-progress span { display:block; height:100%; width:0; background:var(--cp-gold); transition:width .35s ease; }
+.gf-step { margin:0 0 6px; font:400 12px/1 'Plus Jakarta Sans',sans-serif; color:#7A7468; }
+.gf-q { margin:0 0 16px; font-size:clamp(24px,4vw,30px); line-height:1.2; font-weight:500; color:#19110B; }
+.gf-options { display:grid; grid-template-columns:1fr; gap:10px; }
+@media (min-width:560px) { .gf-options { grid-template-columns:1fr 1fr; } }
+.gf-opt { text-align:left; background:#fff; border:1px solid #D9D2C3; padding:14px 16px; font:400 14px/1.4 'Plus Jakarta Sans',sans-serif; color:#19110B; cursor:pointer; transition:border-color .2s, background .2s; }
+.gf-opt:hover { border-color:var(--cp-plum); background:#FBF8F3; }
+.gf-opt[aria-pressed="true"] { border-color:var(--cp-plum); background:var(--cp-plum); color:#fff; }
+.gf-actions { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-top:18px; flex-wrap:wrap; }
+.gf-back { background:none; border:0; padding:8px 0; font:400 13px/1 'Plus Jakarta Sans',sans-serif; color:#52525B; text-decoration:underline; cursor:pointer; }
+.gf-send { background:var(--cp-wa); color:#fff; text-decoration:none; font:600 14px/1 'Plus Jakarta Sans',sans-serif; padding:15px 24px; border-radius:999px; margin-left:auto; }
+.gf-note { margin:12px 0 0; font:300 12px/1.5 'Plus Jakarta Sans',sans-serif; color:#7A7468; }
+.gf-summary { margin:0 0 14px; font:300 15px/1.6 'Plus Jakarta Sans',sans-serif; color:#2b2b2b; }
+@media (prefers-reduced-motion:reduce) { .gf-progress span { transition:none; } }
+</style>
+
+<div id="wa-bar" role="region" aria-label="Contatta il negozio su WhatsApp">
+    <div id="wa-status"><b><span id="wa-dot" aria-hidden="true"></span><span id="wa-state">Profumeria Capricci</span></b><small id="wa-sub">Rispondiamo su WhatsApp</small></div>
+    <a id="wa-cta" href="https://wa.me/393208604264?text=Buongiorno%20Profumeria%20Capricci%2C%20vorrei%20informazioni." target="_blank" rel="noopener noreferrer" data-wa-source="sticky_bar">Scrivici</a>
+</div>
+
+<script>
+(function () {
+  var WA = '393208604264';
+
+  /* ---- Aperto / chiuso, con l'orario di Roma (Lun-Sab 9:30-13:00 e 16:30-20:00) ---- */
+  function romeNow() {
+    var p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Rome', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false }).formatToParts(new Date());
+    var o = {}; p.forEach(function (x) { o[x.type] = x.value; });
+    var map = { Mon: 1, Tue: 2, Wed: 3, Thu: 4, Fri: 5, Sat: 6, Sun: 0 };
+    return { d: map[o.weekday], m: (+o.hour % 24) * 60 + (+o.minute) };
+  }
+  var SLOTS = [[570, 780], [990, 1200]]; // 9:30-13:00, 16:30-20:00
+  function fmt(min) { var h = Math.floor(min / 60), m = min % 60; return h + ':' + (m < 10 ? '0' : '') + m; }
+  function updateStatus() {
+    var t = romeNow(), open = false, next = null, msg;
+    if (t.d >= 1 && t.d <= 6) {
+      for (var i = 0; i < SLOTS.length; i++) {
+        if (t.m >= SLOTS[i][0] && t.m < SLOTS[i][1]) { open = true; msg = 'Siamo aperti fino alle ' + fmt(SLOTS[i][1]); break; }
+        if (t.m < SLOTS[i][0] && next === null) next = 'Riapriamo oggi alle ' + fmt(SLOTS[i][0]);
+      }
+    }
+    if (!open && !next) next = (t.d === 6 ? 'Riapriamo lunedì alle ' : 'Riapriamo domani alle ') + fmt(SLOTS[0][0]);
+    var bar = document.getElementById('wa-bar');
+    bar.classList.toggle('is-open', open);
+    document.getElementById('wa-state').textContent = open ? 'Aperti ora' : 'Ora siamo chiusi';
+    document.getElementById('wa-sub').textContent = open ? msg + ' · rispondiamo subito' : next + ' · scrivici pure';
+  }
+  updateStatus(); setInterval(updateStatus, 60000);
+
+  /* ---- Quiz "Trova il regalo" ---- */
+  var steps = [
+    { key: 'chi', q: 'Per chi è il regalo?', opts: ['Per lei', 'Per lui', 'Per un ragazzo / una ragazza', 'Per me'] },
+    { key: 'cosa', q: 'Cosa preferisci regalare?', opts: ['Un profumo', 'Una borsa o uno zaino', 'Un capo d’abbigliamento', 'Non so, consigliatemi voi'] },
+    { key: 'budget', q: 'Quanto vuoi spendere?', opts: ['Fino a 30 €', 'Da 30 a 60 €', 'Da 60 a 100 €', 'Oltre 100 €'] }
+  ];
+  var ans = {}, cur = 0;
+  var $ = function (id) { return document.getElementById(id); };
+  if (!$('gf-card')) return;
+
+  function render() {
+    var s = steps[cur];
+    $('gf-bar').style.width = ((cur) / steps.length * 100) + '%';
+    $('gf-step').textContent = 'Domanda ' + (cur + 1) + ' di ' + steps.length;
+    $('gf-q').textContent = s.q;
+    var box = $('gf-options'); box.innerHTML = ''; box.hidden = false;
+    $('gf-send').hidden = true; $('gf-note').hidden = true;
+    $('gf-back').hidden = cur === 0;
+    s.opts.forEach(function (label) {
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'gf-opt'; b.textContent = label;
+      b.setAttribute('aria-pressed', ans[s.key] === label ? 'true' : 'false');
+      b.addEventListener('click', function () { ans[s.key] = label; next(); });
+      box.appendChild(b);
+    });
+  }
+  function next() {
+    if (cur < steps.length - 1) { cur++; render(); return; }
+    done();
+  }
+  function done() {
+    $('gf-bar').style.width = '100%';
+    $('gf-step').textContent = 'Fatto';
+    $('gf-q').textContent = 'Perfetto, ecco la tua richiesta';
+    $('gf-options').innerHTML = '<p class="gf-summary"><strong>' + ans.chi + '</strong> · ' + ans.cosa + ' · ' + ans.budget + '</p>';
+    var msg = 'Buongiorno Profumeria Capricci, cerco un regalo di Natale. Per chi: ' + ans.chi.toLowerCase() +
+      '. Cosa: ' + ans.cosa.toLowerCase() + '. Budget: ' + ans.budget + '. Cosa mi consigliate?';
+    $('gf-send').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+    $('gf-send').hidden = false; $('gf-note').hidden = false;
+    $('gf-back').hidden = false;
+    if (window.posthog) posthog.capture('gift_finder_completed', { chi: ans.chi, cosa: ans.cosa, budget: ans.budget });
+  }
+  $('gf-back').addEventListener('click', function () {
+    if (!$('gf-send').hidden) { cur = steps.length - 1; } else if (cur > 0) { cur--; }
+    render();
+  });
+  render();
+})();
+
+/* Nel tracciamento WhatsApp aggiunge da quale pulsante arriva il click */
+document.addEventListener('click', function (ev) {
+  var a = ev.target.closest && ev.target.closest('a[data-wa-source]');
+  if (a && window.posthog) posthog.capture('whatsapp_source', { source: a.getAttribute('data-wa-source') });
+}, true);
+</script>
+
 </body>
 </html>
