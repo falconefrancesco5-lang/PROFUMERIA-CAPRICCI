@@ -368,7 +368,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                         <span id="wishlist-count" class="ml-1 text-[10px] font-medium tracking-wider">0</span>
                     </button>
 
-                    <button id="open-bag-btn" aria-label="Lista richiesta" class="relative p-2 hover:opacity-75 transition flex items-center">
+                    <button id="open-bag-btn" aria-label="Apri carrello" class="relative p-2 hover:opacity-75 transition flex items-center">
                         <i data-lucide="shopping-bag" class="w-[18px] h-[18px] stroke-[1.5]"></i>
                         <span id="bag-count" class="ml-1.5 w-4 h-4 rounded-full bg-lv-fuchsia text-white text-[9px] font-semibold flex items-center justify-center">0</span>
                     </button>
@@ -1267,8 +1267,8 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
     <div id="bag-backdrop" class="fixed inset-0 z-50 hidden bg-black/45 backdrop-blur-xs"></div>
     <aside id="bag-drawer" class="fixed top-0 right-0 z-50 h-full w-full max-w-md bg-white shadow-2xl transform translate-x-full lv-drawer flex flex-col">
         <div class="px-6 py-5 border-b border-lv-hairline flex items-center justify-between">
-            <span class="text-xs uppercase tracking-[0.2em] font-medium text-zinc-900">La Tua Lista Richiesta</span>
-            <button id="close-bag-btn" aria-label="Chiudi lista richiesta" class="p-1.5 text-zinc-500 hover:text-lv-plum transition">
+            <span class="text-xs uppercase tracking-[0.2em] font-medium text-zinc-900">Il Tuo Carrello</span>
+            <button id="close-bag-btn" aria-label="Chiudi carrello" class="p-1.5 text-zinc-500 hover:text-lv-plum transition">
                 <i data-lucide="x" class="w-5 h-5 stroke-[1.5]"></i>
             </button>
         </div>
@@ -1311,20 +1311,16 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                 </span>
             </label>
 
-            <div>
-                <label for="payment-select" class="block text-[10px] uppercase tracking-[0.18em] text-zinc-500 mb-1.5">Pagamento preferito</label>
-                <select id="payment-select" class="w-full px-3 py-2.5 bg-white border border-zinc-300 text-xs text-zinc-800 focus:outline-none focus:border-lv-plum">
-                    <option value="Klarna — 3 rate senza interessi">Klarna — 3 rate senza interessi</option>
-                    <option value="Scalapay — 3 rate senza interessi">Scalapay — 3 rate senza interessi</option>
-                    <option value="Carta di Credito (Visa / Mastercard / Amex)">Carta di Credito</option>
-                    <option value="Pagamento al Ritiro in negozio">Pagamento al Ritiro in negozio</option>
-                </select>
+            <div id="bag-summary" class="space-y-1.5 text-xs text-zinc-600">
+                <div class="flex justify-between"><span>Subtotale</span><strong id="bag-subtotal">€ 0,00</strong></div>
+                <div class="flex justify-between"><span>Consegna</span><strong id="bag-shipping">Da calcolare</strong></div>
+                <div class="flex justify-between pt-2 border-t border-lv-hairline text-sm text-lv-plum"><span>Totale</span><strong id="bag-total">€ 0,00</strong></div>
             </div>
 
-            <p class="text-[11px] text-zinc-500 font-light leading-snug">Prezzi e disponibilità ti vengono confermati dal negozio su WhatsApp, prima di qualsiasi pagamento.</p>
+            <p class="text-[11px] text-zinc-500 font-light leading-snug">Pagamento sicuro tramite Stripe. Per la consegna a domicilio inserirai indirizzo e recapito durante il checkout.</p>
 
             <button id="complete-order-btn" class="btn-lv-primary w-full py-3.5 text-xs uppercase tracking-[0.2em] font-medium disabled:opacity-40 disabled:cursor-not-allowed">
-                Invia la Richiesta su WhatsApp
+                Procedi al pagamento sicuro
             </button>
         </div>
     </aside>
@@ -2140,7 +2136,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                         Chiedi prezzo e disponibilità su WhatsApp
                     </a>
 
-                    ${product.status === 'soldout' ? '' : `<button type="button" onclick="addProductToBag(${product.id})" class="cx-secondary">Aggiungi alla lista richiesta</button>`}
+                    ${(Number.isFinite(product.price) && product.price > 0 && !product.status) ? `<button type="button" onclick="addProductToBag(${product.id}); closeProductDrawer(); openBagDrawer();" class="cx-secondary">Aggiungi al carrello</button>` : `<p class="text-xs text-zinc-500 border border-zinc-200 p-3">Questo articolo non è attualmente acquistabile online. Contattaci su WhatsApp per informazioni.</p>`}
 
                     <div class="pt-4 border-t border-lv-hairline space-y-4 text-xs text-zinc-600 font-light leading-relaxed">
                         ${isPf ? pfDetailsHTML(product) : ''}
@@ -2238,38 +2234,26 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
             document.body.style.overflow = '';
         }
 
-        // 10. SHOPPING BAG & CHECKOUT
+        // 10. CARRELLO & CHECKOUT STRIPE
         function addProductToBag(productId) {
             const product = catalogProducts.find(p => p.id === productId);
-            if (!product) return;
-
+            if (!product || !Number.isFinite(product.price) || product.price <= 0 || product.status) {
+                showToast('Articolo non disponibile per l’acquisto online');
+                return;
+            }
             const chosenOption = activeOptionInDrawer || product.defaultOption;
             const existing = bag.find(item => item.id === productId && item.option === chosenOption);
-
-            if (existing) {
-                existing.qty += 1;
-            } else {
-                bag.push({
-                    id: product.id,
-                    name: product.name,
-                    price: product.price,
-                    image: product.image,
-                    option: chosenOption,
-                    qty: 1
-                });
-            }
-
+            if (existing) existing.qty = Math.min(existing.qty + 1, 10);
+            else bag.push({ id: product.id, name: product.name, price: product.price, image: product.image, option: chosenOption, qty: 1 });
             persistState();
             updateBagUI();
-            showToast('Aggiunto alla lista richiesta');
+            showToast('Prodotto aggiunto al carrello');
         }
 
         function changeBagQty(index, delta) {
             if (!bag[index]) return;
-            bag[index].qty += delta;
-            if (bag[index].qty <= 0) {
-                bag.splice(index, 1);
-            }
+            bag[index].qty = Math.min(10, bag[index].qty + delta);
+            if (bag[index].qty <= 0) bag.splice(index, 1);
             persistState();
             updateBagUI();
         }
@@ -2280,38 +2264,48 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
             updateBagUI();
         }
 
+        function getBagSubtotal() {
+            return bag.reduce((sum, item) => {
+                const product = catalogProducts.find(p => p.id === item.id);
+                return sum + (product && Number.isFinite(product.price) ? product.price * item.qty : 0);
+            }, 0);
+        }
+
+        function getDeliveryCost(subtotal) {
+            if (deliveryMode === 'neg') return 0;
+            if (deliveryMode === 'catania') return 3.50;
+            return subtotal >= 59 ? 0 : 4.90;
+        }
+
         function updateBagUI() {
             const countEl = document.getElementById('bag-count');
             const container = document.getElementById('bag-items');
             const checkoutBtn = document.getElementById('complete-order-btn');
+            const subtotal = getBagSubtotal();
+            const shipping = bag.length ? getDeliveryCost(subtotal) : 0;
             if (countEl) countEl.textContent = bag.reduce((sum, item) => sum + item.qty, 0);
             if (checkoutBtn) checkoutBtn.disabled = bag.length === 0;
+            const subtotalEl = document.getElementById('bag-subtotal');
+            const shippingEl = document.getElementById('bag-shipping');
+            const totalEl = document.getElementById('bag-total');
+            if (subtotalEl) subtotalEl.textContent = formatEuro(subtotal);
+            if (shippingEl) shippingEl.textContent = bag.length === 0 ? '—' : (shipping === 0 ? 'Gratis' : formatEuro(shipping));
+            if (totalEl) totalEl.textContent = formatEuro(subtotal + shipping);
             if (!container) return;
-
             if (bag.length === 0) {
-                container.innerHTML = `
-                    <div class="py-16 text-center space-y-3">
-                        <p class="font-maison text-2xl text-zinc-800">La tua lista è vuota</p>
-                        <p class="text-xs text-zinc-500 font-light">Aggiungi i prodotti che ti interessano e chiedi tutto con un solo messaggio.</p>
-                    </div>`;
+                container.innerHTML = `<div class="py-16 text-center space-y-3"><p class="font-maison text-2xl text-zinc-800">Il tuo carrello è vuoto</p><p class="text-xs text-zinc-500 font-light">Aggiungi i prodotti al carrello per procedere al pagamento.</p></div>`;
                 return;
             }
-
-            container.innerHTML = bag.map((item, idx) => `
-                <div class="flex gap-4 pb-5 border-b border-lv-hairline">
+            container.innerHTML = bag.map((item, idx) => {
+                const product = catalogProducts.find(p => p.id === item.id);
+                const price = product && Number.isFinite(product.price) ? product.price : 0;
+                return `<div class="flex gap-4 pb-5 border-b border-lv-hairline">
                     <img src="${item.image}" alt="${item.name}" class="w-20 h-24 object-cover bg-lv-stone shrink-0" loading="lazy" decoding="async">
                     <div class="flex-1 flex flex-col justify-between">
-                        <div class="flex items-start justify-between gap-2">
-                            <h4 class="text-xs font-medium text-zinc-900 leading-snug">${item.name}</h4>
-                            <button onclick="removeBagItem(${idx})" aria-label="Rimuovi articolo" class="text-zinc-400 hover:text-zinc-800 text-xs">✕</button>
-                        </div>
-                        <div class="flex items-center gap-3 pt-2">
-                            <button onclick="changeBagQty(${idx}, -1)" aria-label="Diminuisci quantità" class="w-6 h-6 border border-zinc-300 text-xs flex items-center justify-center hover:border-lv-plum">−</button>
-                            <span class="text-xs font-medium w-4 text-center">${item.qty}</span>
-                            <button onclick="changeBagQty(${idx}, 1)" aria-label="Aumenta quantità" class="w-6 h-6 border border-zinc-300 text-xs flex items-center justify-center hover:border-lv-plum">+</button>
-                        </div>
-                    </div>
-                </div>`).join('');
+                        <div class="flex items-start justify-between gap-2"><div><h4 class="text-xs font-medium text-zinc-900 leading-snug">${item.name}</h4><p class="text-[11px] text-zinc-500 mt-1">${formatEuro(price)} cad.</p></div><button onclick="removeBagItem(${idx})" aria-label="Rimuovi articolo" class="text-zinc-400 hover:text-zinc-800 text-xs">✕</button></div>
+                        <div class="flex items-center justify-between pt-2"><div class="flex items-center gap-3"><button onclick="changeBagQty(${idx}, -1)" aria-label="Diminuisci quantità" class="w-6 h-6 border border-zinc-300 text-xs flex items-center justify-center hover:border-lv-plum">−</button><span class="text-xs font-medium w-4 text-center">${item.qty}</span><button onclick="changeBagQty(${idx}, 1)" aria-label="Aumenta quantità" class="w-6 h-6 border border-zinc-300 text-xs flex items-center justify-center hover:border-lv-plum">+</button></div><strong class="text-xs text-zinc-800">${formatEuro(price * item.qty)}</strong></div>
+                    </div></div>`;
+            }).join('');
         }
 
         function openBagDrawer() {
@@ -2327,19 +2321,23 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
             document.body.style.overflow = '';
         }
 
-        function submitLuxuryOrder() {
+        async function submitLuxuryOrder() {
             if (bag.length === 0) return;
-            const payment = document.getElementById('payment-select').value;
-            const gift = document.getElementById('gift-wrap-checkbox').checked ? 'Sì' : 'No';
-            const delivery = deliveryMode === 'neg' ? 'Ritiro in negozio'
-                : (deliveryMode === 'catania' ? 'Consegna Ramacca & Catania' : 'Corriere Italia');
-            const lines = bag.map(i => '- ' + i.qty + ' x ' + i.name).join('\n');
-            const name = currentUser ? '\nNome: ' + currentUser.firstName + ' ' + currentUser.lastName : '';
-            openWhatsApp('Buongiorno Profumeria Capricci, vorrei sapere prezzo e disponibilità di:\n' + lines +
-                '\nConsegna: ' + delivery + '\nPagamento preferito: ' + payment + '\nConfezione regalo: ' + gift + name);
-            closeBagDrawer();
-            showModal('Richiesta pronta', 'Si è aperto WhatsApp con la tua lista: premi Invia. Il negozio ti confermerà prezzi e disponibilità.',
-                [['Consegna', delivery], ['Pagamento preferito', payment], ['Confezione regalo', gift]]);
+            const button = document.getElementById('complete-order-btn');
+            const originalText = button ? button.textContent : '';
+            if (button) { button.disabled = true; button.textContent = 'Apertura checkout sicuro…'; }
+            try {
+                const response = await fetch('/api/create-checkout-session', {
+                    method: 'POST', headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ items: bag.map(item => ({ id: item.id, qty: item.qty })), deliveryMode, giftWrap: !!document.getElementById('gift-wrap-checkbox').checked })
+                });
+                const data = await response.json().catch(() => ({}));
+                if (!response.ok || !data.url) throw new Error(data.error || 'Non è stato possibile avviare il pagamento. Riprova tra poco.');
+                window.location.assign(data.url);
+            } catch (error) {
+                showModal('Checkout non disponibile', error.message || 'Si è verificato un errore. Riprova.', []);
+                if (button) { button.disabled = bag.length === 0; button.textContent = originalText; }
+            }
         }
 
         function openWhatsApp(text) {
@@ -2408,7 +2406,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                             <p class="text-xs text-zinc-500 font-light">${u.phone}</p>
                             <p class="text-xs text-zinc-500 font-light">${u.address}</p>
                         </div>
-                        <button onclick="closeAccountDrawer(); openBagDrawer();" class="btn-lv-primary w-full py-3.5 text-xs uppercase tracking-[0.18em] font-medium">Vai alla lista richiesta</button>
+                        <button onclick="closeAccountDrawer(); openBagDrawer();" class="btn-lv-primary w-full py-3.5 text-xs uppercase tracking-[0.18em] font-medium">Vai al carrello</button>
                         <button onclick="logoutClient()" class="cx-secondary">Cancella i miei dati</button>
                     </div>`;
                 return;
@@ -2491,8 +2489,9 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                 if (w) wishlist = JSON.parse(w);
                 if (u) currentUser = JSON.parse(u);
                 const known = id => catalogProducts.some(p => p.id === id);
-                bag = bag.filter(i => known(i.id));
                 wishlist = wishlist.filter(known);
+                bag = bag.filter(i => { const p = catalogProducts.find(product => product.id === i.id); return p && Number.isFinite(p.price) && p.price > 0 && !p.status; })
+                    .map(i => { const p = catalogProducts.find(product => product.id === i.id); return { ...i, name: p.name, price: p.price, image: p.image, qty: Math.max(1, Math.min(10, Number(i.qty) || 1)) }; });
             } catch (e) {}
         }
 
@@ -2588,6 +2587,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
                 closeMenuDrawer(); closeAccountDrawer(); closeProductDrawer(); closeWishlistDrawer(); closeBagDrawer(); closeMaisonModal();
             });
             document.getElementById('year').textContent = new Date().getFullYear();
+            if (new URLSearchParams(location.search).get('checkout') === 'cancelled') showToast('Pagamento annullato: il carrello è ancora disponibile');
 
             const contactForm = document.getElementById('negozio-contact-form');
             if (contactForm) {
@@ -2945,7 +2945,7 @@ const CX_IMG = ["anekke-00.webp", "anekke-01.webp", "anekke-02.webp", "anekke-03
   const dock = el('nav', { id: 'cx-dock', 'aria-label': 'Azioni rapide' },
     `<a href="https://wa.me/${WA}" target="_blank" rel="noopener">WhatsApp</a>
      <button type="button" data-a="cat">Collezione</button>
-     <button type="button" data-a="bag">Lista (<span>0</span>)</button>`);
+     <button type="button" data-a="bag">Carrello (<span>0</span>)</button>`);
   document.body.appendChild(dock);
   $('[data-a="cat"]', dock).onclick = () => navigateToDepartment('Tutte le Creazioni');
   $('[data-a="bag"]', dock).onclick = () => openBagDrawer();

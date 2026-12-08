@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2D0A31"><title>Pagamento | Profumeria Capricci</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box}body{margin:0;background:#faf9f7;color:#211523;font-family:'Plus Jakarta Sans',sans-serif;min-height:100vh;display:grid;place-items:center;padding:24px}.card{width:min(100%,560px);background:white;border:1px solid #e8e1e6;padding:clamp(28px,6vw,56px);text-align:center;box-shadow:0 20px 70px #2d0a3110}.brand{font:600 13px 'Plus Jakarta Sans';letter-spacing:.28em;text-transform:uppercase;color:#2d0a31}.mark{width:58px;height:58px;border-radius:50%;display:grid;place-items:center;margin:30px auto 18px;background:#f4edf4;color:#2d0a31;font-size:28px}.mark.pending{background:#fff7e6;color:#916b24}h1{font:500 clamp(34px,7vw,46px) 'Cormorant Garamond',serif;margin:0 0 12px;color:#2d0a31}p{font-size:14px;line-height:1.8;color:#69616a}.details{margin:24px 0;padding:16px;background:#faf8f6;font-size:12px;color:#514651}.btn{display:inline-block;margin-top:12px;padding:14px 24px;background:#2d0a31;color:white;text-decoration:none;font-size:11px;letter-spacing:.16em;text-transform:uppercase}.small{font-size:11px;color:#8a828b}
+  </style>
+</head>
+<body><main class="card"><div class="brand">Profumeria Capricci</div><div id="mark" class="mark">✓</div><h1 id="heading">Verifica del pagamento</h1><p id="message">Stiamo verificando la conferma del pagamento con Stripe. Attendi qualche secondo.</p><div id="details" class="details" hidden></div><p class="small">La conferma definitiva dell’ordine viene registrata in modo sicuro dal nostro sistema.</p><a class="btn" href="/">Torna al negozio</a></main>
+<script>
+(async function(){
+  const params=new URLSearchParams(location.search), id=params.get('session_id');
+  const heading=document.getElementById('heading'), message=document.getElementById('message'), details=document.getElementById('details'), mark=document.getElementById('mark');
+  if(!id){heading.textContent='Nessuna sessione trovata';message.textContent='Non è presente un riferimento di pagamento. Puoi tornare al negozio.';return;}
+  try{
+    const response=await fetch('/api/checkout-session?session_id='+encodeURIComponent(id));
+    const data=await response.json();
+    if(!response.ok) throw new Error(data.error||'Verifica non riuscita');
+    if(data.payment_status==='paid'){
+      heading.textContent='Grazie per il tuo ordine!';message.textContent='Il pagamento è stato confermato. Profumeria Capricci ha ricevuto la conferma e preparerà il tuo ordine.';
+      details.hidden=false;details.textContent='Ordine '+data.id+' · Totale '+new Intl.NumberFormat('it-IT',{style:'currency',currency:(data.currency||'eur').toUpperCase()}).format((data.amount_total||0)/100)+(data.customer_name?' · '+data.customer_name:'');
+    }else{
+      mark.classList.add('pending');mark.textContent='…';heading.textContent='Pagamento in elaborazione';message.textContent='Stripe non ha ancora segnalato il pagamento come completato. Se hai appena pagato, attendi la conferma; altrimenti torna al negozio e riprova.';
+    }
+  }catch(error){mark.classList.add('pending');mark.textContent='!';heading.textContent='Verifica temporaneamente non disponibile';message.textContent=error.message+' Se hai completato il pagamento, contatta il negozio prima di ripetere l’ordine.';}
+})();
+</script></body></html>
