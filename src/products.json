@@ -1,0 +1,1338 @@
+[
+  {
+    "id": 101,
+    "name": "Trench Blu con Cintura Stampata",
+    "price": 89.95,
+    "department": "Abbigliamento",
+    "subCategory": "Trench",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 102,
+    "name": "Borsa a Tracolla Fantasia Patchwork",
+    "price": 85.95,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 103,
+    "name": "Zaino Verde Salvia con Violino",
+    "price": 103.95,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 104,
+    "name": "Zaino Time to Bloom con Manico",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 105,
+    "name": "Zaino Grigio Sing Your Soul",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 106,
+    "name": "Zaino Patchwork con Doppio Manico",
+    "price": 91.96,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 107,
+    "name": "Mini Zaino Time to Bloom",
+    "price": 77.95,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 108,
+    "name": "Zaino Floreale con Inserti Marroni",
+    "price": 91.95,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 109,
+    "name": "Tracolla Sing Your Soul",
+    "price": 80.95,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 110,
+    "name": "Tracolla Patchwork con Tasca Crema",
+    "price": 82.95,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 111,
+    "name": "Portamonete Time to Bloom",
+    "price": 31.95,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 112,
+    "name": "Portafoglio Nero con Borchiette",
+    "price": 43.95,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 113,
+    "name": "Portafoglio Multicolore con Zip",
+    "price": 43.95,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 114,
+    "name": "Portamonete Argento e Nero",
+    "price": 31.95,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 115,
+    "name": "Trench Terracotta con Cintura",
+    "price": 89.95,
+    "department": "Abbigliamento",
+    "subCategory": "Trench",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 116,
+    "name": "Giacca Beige con Coulisse",
+    "price": 75.95,
+    "department": "Abbigliamento",
+    "subCategory": "Giacche & Piumini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 117,
+    "name": "Piumino Lungo con Cappuccio e Cintura",
+    "price": null,
+    "department": "Abbigliamento",
+    "subCategory": "Giacche & Piumini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 118,
+    "name": "Piumino Corto Multicolore",
+    "price": null,
+    "department": "Abbigliamento",
+    "subCategory": "Giacche & Piumini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 119,
+    "name": "Borsa Bordeaux con Fascia Floreale",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 120,
+    "name": "Zaino Grande Sing Your Soul",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 201,
+    "name": "Guilty Absolu de Parfum Pour Femme",
+    "price": 95,
+    "department": "Profumeria",
+    "subCategory": "Donna",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 202,
+    "name": "Guilty Absolu de Parfum Pour Homme",
+    "price": 95,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 203,
+    "name": "Acqua di Giò",
+    "price": 110,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 204,
+    "name": "N°5",
+    "price": 130,
+    "department": "Profumeria",
+    "subCategory": "Donna",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 205,
+    "name": "Homme",
+    "price": 49.9,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 206,
+    "name": "L’Eau de Parfum Intense",
+    "price": null,
+    "department": "Profumeria",
+    "subCategory": "Donna",
+    "status": "soldout",
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 208,
+    "name": "Boss Bottled",
+    "price": null,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": "soldout",
+    "optionType": "Versioni disponibili",
+    "options": [
+      "Eau de Toilette",
+      "Infinite",
+      "Eau de Parfum",
+      "Parfum",
+      "Elixir"
+    ]
+  },
+  {
+    "id": 209,
+    "name": "Lady Million",
+    "price": null,
+    "department": "Profumeria",
+    "subCategory": "Donna",
+    "status": "soldout",
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 210,
+    "name": "Alien",
+    "price": null,
+    "department": "Profumeria",
+    "subCategory": "Donna",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 211,
+    "name": "Versus Blue Jeans",
+    "price": 24.99,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 212,
+    "name": "Pour Homme",
+    "price": 132,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 213,
+    "name": "Light Blue",
+    "price": 80.9,
+    "department": "Profumeria",
+    "subCategory": "Donna",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 214,
+    "name": "Eros",
+    "price": 110,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 215,
+    "name": "Le Male",
+    "price": 75,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 216,
+    "name": "Roma Uomo",
+    "price": 59.9,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 217,
+    "name": "Sauvage",
+    "price": null,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": "soldout",
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 218,
+    "name": "J’adore",
+    "price": null,
+    "department": "Profumeria",
+    "subCategory": "Donna",
+    "status": "soldout",
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 221,
+    "name": "1 Million",
+    "price": null,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": "soldout",
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 223,
+    "name": "Sì",
+    "price": null,
+    "department": "Profumeria",
+    "subCategory": "Donna",
+    "status": "soldout",
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 224,
+    "name": "CK One",
+    "price": 60,
+    "department": "Profumeria",
+    "subCategory": "Unisex",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 225,
+    "name": "CK Be",
+    "price": 60,
+    "department": "Profumeria",
+    "subCategory": "Unisex",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 401,
+    "name": "Zaino Monogram Cuoio con Borchie",
+    "price": 93.95,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 402,
+    "name": "Zaino Monogram Moro con Borchie",
+    "price": 93.95,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 403,
+    "name": "Zaino Shopper con Pochette Bordeaux",
+    "price": 81.85,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 404,
+    "name": "Zaino Shopper con Pochette Nero",
+    "price": 81.85,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 405,
+    "name": "Zaino Tecnico Monogram Marrone",
+    "price": 81.85,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 406,
+    "name": "Zaino Tecnico Monogram Nero",
+    "price": 81.85,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 407,
+    "name": "Borsa Trapuntata con Maniglia Bordeaux",
+    "price": 58.95,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 408,
+    "name": "Borsa Trapuntata con Maniglia Nero",
+    "price": 58.95,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 409,
+    "name": "Zaino Tondo con Tasca in Suede Bordeaux",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 410,
+    "name": "Zaino Tondo con Tasca in Suede Nero",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 411,
+    "name": "Zaino con Tasca Curva Nero",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 412,
+    "name": "Zaino con Tasca Curva Bordeaux",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 413,
+    "name": "Zaino con Tasca Curva Cammello",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 414,
+    "name": "Zaino con Tasca Curva Verde",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 415,
+    "name": "Zaino con Tasca Curva Tortora",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 416,
+    "name": "Zaino con Patta Frontale Nero",
+    "price": 76,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 417,
+    "name": "Zaino con Patta Frontale Rosso",
+    "price": 76,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 418,
+    "name": "Zaino con Patta Frontale Cammello",
+    "price": 76,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 419,
+    "name": "Zaino con Patta Frontale Grigio Viola",
+    "price": 76,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 420,
+    "name": "Zaino Monogram Geometrico con Banda Nera",
+    "price": 76,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 421,
+    "name": "Zaino Secchiello in Suede Nero",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 422,
+    "name": "Zaino Secchiello in Suede Blu",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 423,
+    "name": "Zaino Secchiello in Suede Bordeaux",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 424,
+    "name": "Zaino Secchiello in Suede Cioccolato",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 425,
+    "name": "Zaino Tondo con Zip Frontale Nero",
+    "price": 81.95,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 426,
+    "name": "Zaino Tondo con Zip Frontale Marrone",
+    "price": 81.95,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 427,
+    "name": "Zaino Tondo con Zip Frontale Blu Polvere",
+    "price": 81.95,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 428,
+    "name": "Zaino Tondo con Zip Frontale Tortora",
+    "price": 81.95,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 429,
+    "name": "Zaino Vintage con Tasca Nero",
+    "price": 76,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 430,
+    "name": "Zaino Vintage con Tasca Bordeaux",
+    "price": 76,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 431,
+    "name": "Zaino Vintage con Tasca Cammello",
+    "price": 76,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 432,
+    "name": "Zaino Vintage con Tasca Oliva",
+    "price": 76,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 433,
+    "name": "Zaino con Zip Verticale Nero",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 434,
+    "name": "Zaino con Zip Verticale Bordeaux",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 435,
+    "name": "Zaino con Zip Verticale Marrone",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 436,
+    "name": "Zaino con Zip Verticale Cammello",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 437,
+    "name": "Zaino con Zip Verticale Tortora",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 438,
+    "name": "Pochette Trapuntata Nero",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 439,
+    "name": "Pochette Trapuntata Bordeaux",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 440,
+    "name": "Pochette Trapuntata Bronzo",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 441,
+    "name": "Zaino Monogram con Cagnolino e Pochette Nero",
+    "price": 81.85,
+    "department": "Pelletteria",
+    "subCategory": "Zaini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 442,
+    "name": "Borsa a Spalla in Suede con Patta Bordeaux",
+    "price": 70.15,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 443,
+    "name": "Borsa a Spalla in Suede con Patta Nero",
+    "price": 70.15,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 444,
+    "name": "Borsa a Spalla in Suede con Patta Tortora",
+    "price": 70.15,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 445,
+    "name": "Borsa Hobo in Suede con Tracolla Grigio Blu",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 446,
+    "name": "Borsa Hobo in Suede con Tracolla Nero",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 447,
+    "name": "Borsa Hobo in Suede con Tracolla Tortora",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 448,
+    "name": "Borsa con Patta e Catena Prugna",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 449,
+    "name": "Mini Borsa con Patta e Catena Gesso",
+    "price": 64.3,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 450,
+    "name": "Mini Borsa con Patta e Catena Rosa Cipria",
+    "price": 64.3,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 451,
+    "name": "Borsa con Patta e Catena Verde Muschio",
+    "price": null,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 452,
+    "name": "Mini Borsa con Patta e Catena Marrone",
+    "price": 64.3,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 453,
+    "name": "Borsa Croissant a Spalla Nero",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 454,
+    "name": "Borsa Croissant a Spalla Blu Polvere",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 455,
+    "name": "Borsa Croissant a Spalla Marrone",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 456,
+    "name": "Borsa Croissant a Spalla Tortora",
+    "price": 58.45,
+    "department": "Pelletteria",
+    "subCategory": "Borse",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 457,
+    "name": "Total Look Cappotto Cioccolato con Cintura",
+    "price": null,
+    "department": "Abbigliamento",
+    "subCategory": "Total Look",
+    "status": "soon",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 458,
+    "name": "Total Look Maglione Verde e Gonna in Pelle",
+    "price": null,
+    "department": "Abbigliamento",
+    "subCategory": "Total Look",
+    "status": "soon",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 459,
+    "name": "Total Look Bomber Bordeaux e Shorts in Velluto",
+    "price": null,
+    "department": "Abbigliamento",
+    "subCategory": "Total Look",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 460,
+    "name": "Total Look Cappotto Lungo Marrone",
+    "price": null,
+    "department": "Abbigliamento",
+    "subCategory": "Total Look",
+    "status": "soon",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 461,
+    "name": "Total Look Mantella Nera con Cintura",
+    "price": 79.9,
+    "department": "Abbigliamento",
+    "subCategory": "Total Look",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 462,
+    "name": "Total Look Mantella Tortora con Cintura",
+    "price": 79.9,
+    "department": "Abbigliamento",
+    "subCategory": "Total Look",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 463,
+    "name": "Mantella con Cappuccio Cammello",
+    "price": 89.9,
+    "department": "Abbigliamento",
+    "subCategory": "Giacche & Piumini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 464,
+    "name": "Mantella con Cappuccio Verde Oliva",
+    "price": 89.9,
+    "department": "Abbigliamento",
+    "subCategory": "Giacche & Piumini",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 465,
+    "name": "Giacca Corta in Tweed con Bordi in Pelle",
+    "price": null,
+    "department": "Abbigliamento",
+    "subCategory": "Giacche & Piumini",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 466,
+    "name": "Total Look Top e Gonna Cioccolato con Fiocco",
+    "price": 9.99,
+    "department": "Abbigliamento",
+    "subCategory": "Total Look",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 467,
+    "name": "Pochette con Zip Nera",
+    "price": 22.2,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 468,
+    "name": "Pochette con Zip Rosa Antico",
+    "price": 22.2,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 469,
+    "name": "Pochette con Zip Verde Muschio",
+    "price": 22.2,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 470,
+    "name": "Pochette con Zip Prugna",
+    "price": 22.2,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 471,
+    "name": "Portagioie da Viaggio con Specchio LED",
+    "price": 33.9,
+    "department": "Accessori Moda",
+    "subCategory": "Portagioie",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 472,
+    "name": "Set Berretto e Sciarpa Tortora",
+    "price": 46.75,
+    "department": "Accessori Moda",
+    "subCategory": "Sciarpe & Berretti",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 473,
+    "name": "Set Berretto e Sciarpa Nero",
+    "price": 46.75,
+    "department": "Accessori Moda",
+    "subCategory": "Sciarpe & Berretti",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 474,
+    "name": "Set Berretto e Sciarpa Grigio",
+    "price": 46.75,
+    "department": "Accessori Moda",
+    "subCategory": "Sciarpe & Berretti",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 475,
+    "name": "Set Berretto e Sciarpa Nocciola",
+    "price": 46.75,
+    "department": "Accessori Moda",
+    "subCategory": "Sciarpe & Berretti",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 476,
+    "name": "Cappellino Effetto Pelliccia Leopardato",
+    "price": 23.35,
+    "department": "Accessori Moda",
+    "subCategory": "Cappelli",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 477,
+    "name": "Cappello Bucket Effetto Pelliccia Zebrato Beige",
+    "price": 29.2,
+    "department": "Accessori Moda",
+    "subCategory": "Cappelli",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 478,
+    "name": "Cappello Bucket Effetto Pelliccia Zebrato Marrone",
+    "price": 29.2,
+    "department": "Accessori Moda",
+    "subCategory": "Cappelli",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 479,
+    "name": "Portagioie da Viaggio Ovale con Specchio Beige",
+    "price": 29.2,
+    "department": "Accessori Moda",
+    "subCategory": "Portagioie",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 480,
+    "name": "Portagioie da Viaggio Ovale con Specchio Bordeaux",
+    "price": 29.2,
+    "department": "Accessori Moda",
+    "subCategory": "Portagioie",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 481,
+    "name": "Pochette con Zip Blu Polvere",
+    "price": 20.05,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 482,
+    "name": "Pochette con Zip Rosso",
+    "price": 20.05,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 483,
+    "name": "Pochette con Zip Cioccolato",
+    "price": 20.05,
+    "department": "Pelletteria",
+    "subCategory": "Portafogli & Pochette",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 484,
+    "name": "Beauty Case Leopardato Compatto",
+    "price": null,
+    "department": "Accessori Moda",
+    "subCategory": "Beauty Case",
+    "status": "soldout",
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 485,
+    "name": "Beauty Case Leopardato con Manico",
+    "price": 35.05,
+    "department": "Accessori Moda",
+    "subCategory": "Beauty Case",
+    "status": null,
+    "optionType": "Variante",
+    "options": []
+  },
+  {
+    "id": 226,
+    "name": "Classy Wild Rose",
+    "price": 19.99,
+    "department": "Profumeria",
+    "subCategory": "Donna",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 227,
+    "name": "Magnetic Peony",
+    "price": 19.99,
+    "department": "Profumeria",
+    "subCategory": "Donna",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 228,
+    "name": "Divine Poppy",
+    "price": 19.99,
+    "department": "Profumeria",
+    "subCategory": "Donna",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 229,
+    "name": "Sweet Carnation",
+    "price": 19.99,
+    "department": "Profumeria",
+    "subCategory": "Donna",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 230,
+    "name": "Invictus",
+    "price": 135.9,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 231,
+    "name": "Obsession for Men",
+    "price": 40,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  },
+  {
+    "id": 232,
+    "name": "Light Blue Pour Homme",
+    "price": 89.9,
+    "department": "Profumeria",
+    "subCategory": "Uomo",
+    "status": null,
+    "optionType": "Versioni disponibili",
+    "options": []
+  }
+]
